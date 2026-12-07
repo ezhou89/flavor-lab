@@ -5,6 +5,26 @@ as a research-first project: every number is a database lookup or a set
 intersection, every molecule is traced to a source, and unmapped ingredients are
 flagged as gaps — never substituted silently.
 
+**Building in public:** this repo is public by choice (December 2026) — the
+work is developed in the open. The data is research-first under
+non-commercial licenses (see Data provenance below); the MCP server code is
+MIT. Nothing here is for commercial use without permission.
+
+## MCP server — connect from any platform
+
+`mcp-server/` exposes the graph over MCP (stdio): pairing, top pairings,
+recipe breakdowns with two-way D/N scoring, gap list, and the Coffee Lab
+matrix. See `mcp-server/README.md` for the tool list.
+
+```bash
+uvx --from "flavor-mcp @ git+https://github.com/ezhou89/flavor-lab#subdirectory=mcp-server" flavor-mcp
+```
+
+Configs for Claude Desktop, Claude Code, Cursor, and VS Code are in
+`mcp-server/clients/`. ChatGPT has no native MCP — use the HTTP wrapper +
+OpenAPI spec in `mcp-server/hosted/` and `mcp-server/openapi/` as a GPT
+Action (see `mcp-server/clients/README.md`).
+
 ## What it is
 
 - **Pairing engine** over a local FlavorDB snapshot (935 ingredients, 1,788
