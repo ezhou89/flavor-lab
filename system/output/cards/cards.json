@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "maangchi-bulgogi-jeongol",
+    "title": "Bulgogi Stew",
+    "source": "system/output/breakdowns/maangchi-bulgogi-jeongol-2026-12-06.json",
+    "png": "maangchi-bulgogi-jeongol.png",
+    "svg": "maangchi-bulgogi-jeongol.svg"
+  },
+  {
+    "slug": "kylie-high-fiber-rice",
+    "title": "High-Fiber Rice",
+    "source": "system/output/two-way-scoring-pilot-2026-12-06.json",
+    "png": "kylie-high-fiber-rice.png",
+    "svg": "kylie-high-fiber-rice.svg"
+  },
+  {
+    "slug": "hbh-sun-dried-tomato-chicken-orzo",
+    "title": "Creamy Sun-Dried Tomato Chicken & Orzo",
+    "source": "system/output/two-way-scoring-pilot-2026-12-06.json",
+    "png": "hbh-sun-dried-tomato-chicken-orzo.png",
+    "svg": "hbh-sun-dried-tomato-chicken-orzo.svg"
+  },
+  {
+    "slug": "doritos-nacho-cheese",
+    "title": "Doritos Nacho Cheese",
+    "source": "system/output/breakdowns/doritos.md",
+    "png": "doritos-nacho-cheese.png",
+    "svg": "doritos-nacho-cheese.svg"
+  },
+  {
+    "slug": "heinz-ketchup",
+    "title": "Heinz Tomato Ketchup",
+    "source": "system/output/breakdowns/heinz-ketchup.md",
+    "png": "heinz-ketchup.png",
+    "svg": "heinz-ketchup.svg"
+  },
+  {
+    "slug": "soy-sauce",
+    "title": "Soy Sauce",
+    "source": "system/output/breakdowns/soy-sauce.md",
+    "png": "soy-sauce.png",
+    "svg": "soy-sauce.svg"
+  }
+]
