@@ -1,0 +1,279 @@
+{
+  "a": "Cocoa",
+  "a_category": "Seed",
+  "a_molecules": 294,
+  "b": "Potato",
+  "b_category": "Vegetable Tuber",
+  "b_molecules": 254,
+  "shared": 157,
+  "jaccard": 0.402,
+  "rank_for_a": 4,
+  "rank_for_b": 3,
+  "of": 939,
+  "top_quartile_cutoff": 234,
+  "flavor_notes": [
+    {
+      "name": "1-Octen-3-Ol",
+      "pubchem_id": 18827,
+      "flavor_profile": "raw@fishy@oily@earthy@fungal@chicken@mushroom@green"
+    },
+    {
+      "name": "2,3,5,6-Tetramethylpyrazine",
+      "pubchem_id": 14296,
+      "flavor_profile": "chocolate@burnt@lard@musty@coffee@cocoa@soybean@nutty"
+    },
+    {
+      "name": "2,3,5-Trimethylpyrazine",
+      "pubchem_id": 26808,
+      "flavor_profile": "hazelnut@roast@roasted@powdery@potato@must@musty@earthy@cocoa@peanut@nutty"
+    },
+    {
+      "name": "2,3-Diethyl-5-Methylpyrazine",
+      "pubchem_id": 28905,
+      "flavor_profile": "roast@citrus@hazelnut@roasted@wine_like@potato@vegetable@meat@fatty@floral@earthy@woody@musty@fruity@herbaceous@nutty@meaty@spicy@green"
+    },
+    {
+      "name": "2,3-Diethylpyrazine",
+      "pubchem_id": 27458,
+      "flavor_profile": "raw@hazelnut@pepper@nutty@green"
+    },
+    {
+      "name": "2,3-Dimethylpyrazine",
+      "pubchem_id": 22201,
+      "flavor_profile": "butter@caramel@nut@peanut butter@meat@leather@coffee@cocoa@peanut@nutty@almond@walnut"
+    },
+    {
+      "name": "2,3-Pentanedione",
+      "pubchem_id": 11747,
+      "flavor_profile": "butter@cream@caramel@sweet@pungent@creamy@nutty@cheese"
+    },
+    {
+      "name": "2,4,5-Trimethyloxazole",
+      "pubchem_id": 30215,
+      "flavor_profile": "wasabi@roasted@mustard@shellfish@vegetable@nut skin@nutty"
+    },
+    {
+      "name": "2,5-Dimethylpyrazine",
+      "pubchem_id": 31252,
+      "flavor_profile": "roast beef@roasted nuts@grass@medical@cocoa@woody@medicine@roasted nut@medicinal"
+    },
+    {
+      "name": "2,6-Dimethylpyrazine",
+      "pubchem_id": 7938,
+      "flavor_profile": "roast beef@roasted nuts@coffee@cocoa@roasted nut"
+    },
+    {
+      "name": "2-Acetyl-5-Methylfuran",
+      "pubchem_id": 14514,
+      "flavor_profile": "coconut@coumarin@milky@musty@hay@strong@nutty"
+    },
+    {
+      "name": "2-Acetylpyrrole",
+      "pubchem_id": 14079,
+      "flavor_profile": "nut@licorice@coumarin@bread@musty@nutty@walnut"
+    },
+    {
+      "name": "2-Ethyl-3,5-Dimethylpyrazine",
+      "pubchem_id": 26334,
+      "flavor_profile": "roast@burnt almonds@roasted nuts@potato@coffee"
+    },
+    {
+      "name": "2-Ethyl-3-Methylpyrazine",
+      "pubchem_id": 27457,
+      "flavor_profile": "raw@hazelnut@roast@sweat@potato@bread@musty@earthy@peanut@nutty@corn"
+    },
+    {
+      "name": "2-Ethylpyrazine",
+      "pubchem_id": 26331,
+      "flavor_profile": "butter@peanut@musty@cocoa@nutty@wood@roasted@woody@bitter@peanut butter"
+    },
+    {
+      "name": "2-Furaldehyde",
+      "pubchem_id": 7362,
+      "flavor_profile": "fragrant@bread@woody@sweet@baked@almond"
+    },
+    {
+      "name": "2-Isopropyl-5-methylpyrazine",
+      "pubchem_id": 61700,
+      "flavor_profile": "sweat@earthy@coffee@nutty@green"
+    },
+    {
+      "name": "2-Methyl-1-Butanol",
+      "pubchem_id": 8723,
+      "flavor_profile": "roasted@onion@malt@wine@fruity"
+    },
+    {
+      "name": "2-Methylbutyraldehyde",
+      "pubchem_id": 7284,
+      "flavor_profile": "musty@coffee@cocoa@nutty@almond"
+    },
+    {
+      "name": "2-Methylpyrazine",
+      "pubchem_id": 7976,
+      "flavor_profile": "chocolate@roasted@cocoa@peanut@nutty@popcorn@green"
+    },
+    {
+      "name": "2-Methyltetrahydrofuran-3-One",
+      "pubchem_id": 18522,
+      "flavor_profile": "solvent@bread@buttery@sweet@nutty"
+    },
+    {
+      "name": "2-Nonanone",
+      "pubchem_id": 13187,
+      "flavor_profile": "soap@herbal@fresh@fishy@hot milk@earthy@sweet@soapy@weedy@green"
+    },
+    {
+      "name": "2-Pentylfuran",
+      "pubchem_id": 19602,
+      "flavor_profile": "butter@green bean@vegetable@earthy@beany@fruity@metallic@green"
+    },
+    {
+      "name": "23747-48-0",
+      "pubchem_id": 32065,
+      "flavor_profile": "roast@nut@roasted@potato@earthy@baked@peanut"
+    },
+    {
+      "name": "3,5-Dimethyl-2-isobutylpyrazine",
+      "pubchem_id": 578817,
+      "flavor_profile": "hazelnut@earthy@cocoa@musty"
+    },
+    {
+      "name": "3-(Methylthio)propionaldehyde",
+      "pubchem_id": 18635,
+      "flavor_profile": "potato@vegetable@tomato@fishy@musty@earthy@creamy@peanut@cooked potato@beef"
+    },
+    {
+      "name": "3-Methyl-1-butanol",
+      "pubchem_id": 31260,
+      "flavor_profile": "oil@alcoholic@burnt@whiskey@malt@banana@fusel@fruity"
+    },
+    {
+      "name": "3-Methyl-2-butenal",
+      "pubchem_id": 61020,
+      "flavor_profile": "brown@sweet@pungent@fruity@cherry@nutty@almond"
+    },
+    {
+      "name": "3-Methylbutanal",
+      "pubchem_id": 11552,
+      "flavor_profile": "peach@sour@chocolate@ethereal@malt@fatty@aldehydic"
+    },
+    {
+      "name": "3-methylthiopropanol",
+      "pubchem_id": 10448,
+      "flavor_profile": "sulfurous@potato@onion@vegetable@sweet@soup"
+    },
+    {
+      "name": "4-hydroxybenzaldehyde",
+      "pubchem_id": 126,
+      "flavor_profile": "woody@sweet@balsam@nutty@almond"
+    },
+    {
+      "name": "4-methyl-2-phenylpent-2-enal",
+      "pubchem_id": 6435914,
+      "flavor_profile": ""
+    },
+    {
+      "name": "6-Methyl-5-Hepten-2-One",
+      "pubchem_id": 9862,
+      "flavor_profile": "pepper@apple@mushroom@citrus@musty@rubber@nutty@green@hazelnut@bitter@lemongrass"
+    },
+    {
+      "name": "benzaldehyde",
+      "pubchem_id": 240,
+      "flavor_profile": "cherry@almond@sweet@burnt sugar@sharp@strong@bitter"
+    },
+    {
+      "name": "benzyl alcohol",
+      "pubchem_id": 244,
+      "flavor_profile": "berry@balsamic@rose@floral@walnut@sweet@cherry@phenolic@flower@grapefruit"
+    },
+    {
+      "name": "Dimethyl disulfide",
+      "pubchem_id": 12232,
+      "flavor_profile": "citrus@cabbage@sulfurous@putrid@wine_like@onion@vegetable@fatty@floral@earthy@woody@fruity@herbaceous@nutty@meaty@spicy@green"
+    },
+    {
+      "name": "Isobutyraldehyde",
+      "pubchem_id": 6561,
+      "flavor_profile": "malt@fresh@floral@pungent@aldehydic@green"
+    },
+    {
+      "name": "phenylacetaldehyde",
+      "pubchem_id": 998,
+      "flavor_profile": "hyacinth@honey@clover@sweet@hawthorne@cocoa@grapefruit@green@peanut@floral@bitter"
+    },
+    {
+      "name": "Propionaldehyde",
+      "pubchem_id": 527,
+      "flavor_profile": "solvent@alcohol@whiskey@wine@earthy@cocoa@pungent@nutty"
+    },
+    {
+      "name": "salicylic acid",
+      "pubchem_id": 338,
+      "flavor_profile": "nutty@faint@phenolic"
+    },
+    {
+      "name": "trans-3-Hexen-1-ol",
+      "pubchem_id": 5284503,
+      "flavor_profile": "moss@bitter@fresh@fatty@earthy@intensely@green"
+    },
+    {
+      "name": "vanillin",
+      "pubchem_id": 1183,
+      "flavor_profile": "vanilla@chocolate@sweet@creamy"
+    }
+  ],
+  "week": 1,
+  "runners_up": [
+    {
+      "a": "Cocoa",
+      "a_category": "Seed",
+      "a_molecules": 294,
+      "b": "Soybean",
+      "b_category": "Legume",
+      "b_molecules": 225,
+      "shared": 156,
+      "jaccard": 0.43
+    },
+    {
+      "a": "Grape",
+      "a_category": "Fruit",
+      "a_molecules": 261,
+      "b": "Tomato",
+      "b_category": "Vegetable Fruit",
+      "b_molecules": 271,
+      "shared": 152,
+      "jaccard": 0.4
+    },
+    {
+      "a": "Orange",
+      "a_category": "Fruit",
+      "a_molecules": 245,
+      "b": "Ginger",
+      "b_category": "Spice",
+      "b_molecules": 251,
+      "shared": 151,
+      "jaccard": 0.438
+    },
+    {
+      "a": "Soybean",
+      "a_category": "Legume",
+      "a_molecules": 225,
+      "b": "Potato",
+      "b_category": "Vegetable Tuber",
+      "b_molecules": 254,
+      "shared": 150,
+      "jaccard": 0.456
+    },
+    {
+      "a": "Cocoa",
+      "a_category": "Seed",
+      "a_molecules": 294,
+      "b": "Tomato",
+      "b_category": "Vegetable Fruit",
+      "b_molecules": 271,
+      "shared": 149,
+      "jaccard": 0.358
+    }
+  ]
+}
