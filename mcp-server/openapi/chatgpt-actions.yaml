@@ -1,0 +1,194 @@
+openapi: 3.1.0
+info:
+  title: Flavor Lab API (ChatGPT Actions)
+  version: 0.1.0
+  description: |
+    HTTP mirror of the Flavor Lab MCP server, for ChatGPT GPT Actions.
+    ChatGPT does NOT support MCP natively — this spec is a plain HTTP API
+    served by hosted/app.py in the flavor-lab repo. Deploy that wrapper,
+    put its public URL in `servers` below, and import this spec as an
+    Action. All numbers are deterministic lookups over the FlavorDB graph
+    (940 ingredients) and the Coffee Lab matrix — counts only, no
+    intensity/OAV data. Research-first data (FlavorDB CC BY-NC-SA 3.0,
+    FooDB CC BY-NC 4.0): not for commercial use.
+servers:
+  - url: https://YOUR-HOSTED-ENDPOINT
+    description: Deploy hosted/app.py (see hosted/README.md) and replace this URL.
+paths:
+  /pairing:
+    post:
+      operationId: flavorPairing
+      summary: Shared-molecule count + rank between two ingredients
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [ingredient_a, ingredient_b]
+              properties:
+                ingredient_a: { type: string, example: "Parmesan Cheese" }
+                ingredient_b: { type: string, example: "Pear" }
+      responses:
+        '200':
+          description: Pairing result (or an `error` when unmapped)
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  shared: { type: integer, example: 37 }
+                  rank_of_b_for_a: { type: integer, example: 114 }
+                  error: { type: string }
+  /top-pairings:
+    post:
+      operationId: topPairings
+      summary: Top pairing partners for one ingredient
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [ingredient]
+              properties:
+                ingredient: { type: string, example: "Tomato" }
+                n: { type: integer, default: 10, maximum: 50 }
+      responses:
+        '200':
+          description: Ranked partners with shared-molecule counts
+          content:
+            application/json:
+              schema: { type: object }
+  /surprise-pairing:
+    post:
+      operationId: surprisePairing
+      summary: A surprising high-sharing pair (seeded for reproducibility)
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                seed: { type: integer }
+      responses:
+        '200':
+          description: One surprising pair
+          content:
+            application/json:
+              schema: { type: object }
+  /breakdown:
+    post:
+      operationId: breakdown
+      summary: Recipe breakdown — pairwise matrix + deliciousness and nutrition scores
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [ingredients]
+              properties:
+                servings: { type: number, default: 1 }
+                ingredients:
+                  type: array
+                  items:
+                    type: object
+                    required: [name]
+                    properties:
+                      name: { type: string, example: "White rice" }
+                      grams: { type: number, example: 185 }
+      responses:
+        '200':
+          description: D/N scores, pairs, flags
+          content:
+            application/json:
+              schema: { type: object }
+  /gaps:
+    post:
+      operationId: listGaps
+      summary: Current unmapped/thin gap findings from the closure queue
+      requestBody:
+        required: false
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                limit: { type: integer, default: 20, maximum: 100 }
+      responses:
+        '200':
+          description: Gap summary by category
+          content:
+            application/json:
+              schema: { type: object }
+  /coffee/matrix:
+    post:
+      operationId: coffeeMatrix
+      summary: Coffee matrix overview (48 cells, derived vs gap)
+      responses:
+        '200':
+          description: Matrix summary
+          content:
+            application/json:
+              schema: { type: object }
+  /coffee/roast-ladder:
+    post:
+      operationId: coffeeRoastLadder
+      summary: Odor intensity per roast level
+      responses:
+        '200':
+          description: Roast ladder data
+          content:
+            application/json:
+              schema: { type: object }
+  /coffee/extraction-ladder:
+    post:
+      operationId: coffeeExtractionLadder
+      summary: Concentration/TDS/pH per brewing method
+      responses:
+        '200':
+          description: Extraction ladder data
+          content:
+            application/json:
+              schema: { type: object }
+  /coffee/species-contrast:
+    post:
+      operationId: coffeeSpeciesContrast
+      summary: Arabica vs Robusta marker compounds
+      responses:
+        '200':
+          description: Species contrast data
+          content:
+            application/json:
+              schema: { type: object }
+  /coffee/mocha-pairing:
+    post:
+      operationId: coffeeMochaPairing
+      summary: Coffee + cocoa (mocha) pairing with context pairs
+      responses:
+        '200':
+          description: Mocha pairing result
+          content:
+            application/json:
+              schema: { type: object }
+  /coffee/pairing:
+    post:
+      operationId: coffeePairing
+      summary: Shared molecules between Coffee and any ingredient
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [ingredient]
+              properties:
+                ingredient: { type: string, example: "Tea" }
+      responses:
+        '200':
+          description: Coffee pairing result
+          content:
+            application/json:
+              schema: { type: object }

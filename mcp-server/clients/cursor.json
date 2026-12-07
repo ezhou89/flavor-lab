@@ -1,0 +1,1 @@
+{"mcpServers":{"flavor-mcp":{"args":["--from","flavor-mcp @ git+https://github.com/ezhou89/flavor-lab#subdirectory=mcp-server","flavor-mcp"],"command":"uvx"}}}
