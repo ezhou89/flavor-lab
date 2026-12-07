@@ -1,0 +1,110 @@
+{
+ "meta": {
+  "source": "Hand mappings recorded in the pilot/breakdown recipe records. Kinds: generic / form-variant / genus-standin. These are the ONLY non-exact resolutions the server applies, and each result is tagged with its kind.",
+  "entries": 17
+ },
+ "variants": {
+  "black beans": {
+   "id": 284,
+   "kind": "generic",
+   "source": "two-way scoring pilot: Kylie rice",
+   "query": "Black beans"
+  },
+  "cilantro": {
+   "id": 254,
+   "kind": "generic",
+   "source": "two-way scoring pilot: Kylie rice",
+   "query": "Cilantro"
+  },
+  "lime juice": {
+   "id": 241,
+   "kind": "form-variant",
+   "source": "two-way scoring pilot: Kylie rice",
+   "query": "Lime juice"
+  },
+  "chicken breast": {
+   "id": 272,
+   "kind": "generic",
+   "source": "two-way scoring pilot: HBH orzo",
+   "query": "Chicken breast"
+  },
+  "paprika": {
+   "id": 362,
+   "kind": "genus-standin",
+   "source": "two-way scoring pilot: HBH orzo",
+   "query": "Paprika"
+  },
+  "red pepper flakes": {
+   "id": 833,
+   "kind": "generic",
+   "source": "two-way scoring pilot: HBH orzo",
+   "query": "Red pepper flakes"
+  },
+  "black pepper": {
+   "id": 339,
+   "kind": "generic",
+   "source": "two-way scoring pilot: HBH orzo",
+   "query": "Black pepper"
+  },
+  "orzo": {
+   "id": 484,
+   "kind": "generic",
+   "source": "two-way scoring pilot: HBH orzo",
+   "query": "Orzo"
+  },
+  "dijon mustard": {
+   "id": 356,
+   "kind": "form-variant",
+   "source": "two-way scoring pilot: HBH orzo",
+   "query": "Dijon mustard"
+  },
+  "sun dried tomatoes": {
+   "id": 364,
+   "kind": "form-variant",
+   "source": "two-way scoring pilot: HBH orzo",
+   "query": "Sun-dried tomatoes"
+  },
+  "lemon juice": {
+   "id": 240,
+   "kind": "form-variant",
+   "source": "two-way scoring pilot: HBH orzo",
+   "query": "Lemon juice"
+  },
+  "beef tenderloin": {
+   "id": 270,
+   "kind": "generic",
+   "source": "Maangchi bulgogi-jeongol breakdown",
+   "query": "Beef tenderloin"
+  },
+  "soy sauce": {
+   "id": 291,
+   "kind": "form-variant",
+   "source": "Maangchi bulgogi-jeongol breakdown",
+   "query": "Soy sauce"
+  },
+  "sesame oil": {
+   "id": 299,
+   "kind": "form-variant",
+   "source": "Maangchi bulgogi-jeongol breakdown",
+   "query": "Sesame oil"
+  },
+  "napa cabbage": {
+   "id": 353,
+   "kind": "generic",
+   "source": "Maangchi bulgogi-jeongol breakdown",
+   "query": "Napa cabbage"
+  },
+  "green onion": {
+   "id": 472,
+   "kind": "generic",
+   "source": "Maangchi bulgogi-jeongol breakdown",
+   "query": "Green onion"
+  },
+  "white rice": {
+   "id": 55,
+   "kind": "form-variant",
+   "source": "two-way scoring pilot: Kylie rice (entity 55, Rice)",
+   "query": "White rice"
+  }
+ }
+}
