@@ -1,27 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">
 <rect width="1080" height="1350" fill="#fdfcf8"/>
-<text x="64" y="82" font-size="25" font-weight="bold" fill="#777777">FLAVOR GRAPH  ·  WHY IT’S DELICIOUS</text>
-<text x="64" y="178" font-size="56" font-weight="bold" fill="#1a1a1a">Doritos Nacho Cheese</text>
-<text x="64" y="222" font-size="30" fill="#555555">US label breakdown</text>
-<text x="64" y="261" font-size="25" fill="#777777">Published US ingredient list</text>
-<line x1="64" y1="298" x2="1016" y2="298" stroke="#d8d2c4" stroke-width="2"/>
-<text x="64" y="357" font-size="25" font-weight="bold" fill="#1a1a1a">TOP PAIRS — SHARED MOLECULES</text>
-<text x="64" y="404" font-size="29" fill="#1a1a1a">Corn ∩ Tomato</text>
-<rect x="64" y="418" width="842" height="26" fill="#4a7a5b"/>
-<text x="920" y="444" font-size="30" font-weight="bold" fill="#1a1a1a">130</text>
-<text x="64" y="498" font-size="29" fill="#1a1a1a">Onion ∩ Garlic</text>
-<rect x="64" y="512" width="777" height="26" fill="#4a7a5b"/>
-<text x="855" y="538" font-size="30" font-weight="bold" fill="#1a1a1a">120</text>
-<text x="64" y="592" font-size="29" fill="#1a1a1a">Tomato ∩ Onion</text>
-<rect x="64" y="606" width="764" height="26" fill="#4a7a5b"/>
-<text x="842" y="632" font-size="30" font-weight="bold" fill="#1a1a1a">118</text>
-<rect x="64" y="670" width="952" height="84" rx="16" fill="#eef3ee"/>
-<text x="92" y="722" font-size="26" font-weight="bold" fill="#4a7a5b">PAIRWISE BREAKDOWN — counts only, no D/N scores</text>
-<line x1="64" y1="784" x2="1016" y2="784" stroke="#d8d2c4" stroke-width="2"/>
-<text x="64" y="839" font-size="25" font-weight="bold" fill="#1a1a1a">WHY IT’S DELICIOUS</text>
-<text x="64" y="884" font-size="29" fill="#1a1a1a">The savory allium–tomato web does more work than the</text>
-<text x="64" y="924" font-size="29" fill="#1a1a1a">headline cheese — corn ∩ cheddar is only 49.</text>
-<text x="64" y="986" font-size="24" fill="#777777">Gaps: oils, maltodextrin, MSG, spices, colors, flavors unmapped.</text>
+<text x="64" y="79" font-size="25" font-weight="bold" fill="#777777">FLAVOR GRAPH  ·  WHY IT'S DELICIOUS</text>
+<text x="64" y="156" font-size="56" font-weight="bold" fill="#1a1a1a">Doritos Nacho Cheese</text>
+<text x="64" y="198" font-size="30" fill="#555555">US label breakdown</text>
+<text x="64" y="239" font-size="25" fill="#777777">Published US ingredient list</text>
+<line x1="64" y1="280" x2="1016" y2="280" stroke="#d8d2c4" stroke-width="2"/>
+<text x="64" y="471" font-size="26" font-weight="bold" fill="#c98a2d">THE POINT</text>
+<text x="64" y="549" font-size="60" font-weight="bold" fill="#1a1a1a">It's not the cheese. The</text>
+<text x="64" y="621" font-size="60" font-weight="bold" fill="#1a1a1a">allium–tomato web makes</text>
+<text x="64" y="693" font-size="60" font-weight="bold" fill="#1a1a1a">Doritos taste like Doritos.</text>
+<text x="64" y="753" font-size="32" fill="#1a1a1a">The savory web runs corn, tomato, onion and garlic — not</text>
+<text x="64" y="797" font-size="32" fill="#1a1a1a">cheese.</text>
+<text x="64" y="869" font-size="26" font-weight="bold" fill="#1a1a1a">THE PAIR TO TRY</text>
+<text x="64" y="924" font-size="36" fill="#1a1a1a">Corn ∩ Tomato</text>
+<rect x="64" y="943" width="822" height="36" fill="#4a7a5b"/>
+<text x="902" y="982" font-size="46" font-weight="bold" fill="#1a1a1a">130</text>
+<text x="64" y="1051" font-size="30" fill="#1a1a1a">Onion ∩ garlic share 120. Corn ∩ cheddar is only 49.</text>
+<text x="64" y="1226" font-size="22" fill="#777777">Pairwise breakdown — counts only, no D/N scores. Gaps: oils, maltodextrin, MSG,</text>
+<text x="64" y="1256" font-size="22" fill="#777777">spices, colors, flavors unmapped.</text>
 <text x="64" y="1292" font-size="20" fill="#777777">Counts only — FlavorDB has no OAV data. Deterministic DB lookups + set intersections.</text>
 <text x="64" y="1320" font-size="20" fill="#777777">Source: FlavorDB (CC BY-NC-SA 3.0, research use) + USDA FoodData Central.</text>
 </svg>

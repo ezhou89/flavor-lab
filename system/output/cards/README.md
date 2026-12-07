@@ -4,22 +4,27 @@ Shareable visual cards — one per breakdown. Post-ready (1080×1350, 4:5),
 screen-first, in the system's chart style (cream `#fdfcf8`, green `#4a7a5b`,
 amber `#c98a2d`).
 
-Each card shows: dish name + creator credit, top 3 pairs with shared-molecule
-counts, deliciousness + nutrition scores where two-way scoring ran them, a
-one-line "why it's delicious", an optional lever (a swap or add that moves a
-score), and a gaps note. Phase 2 breakdowns (Doritos, Heinz, soy sauce) are
-pairwise-only and say so on the card — no D/N scores invented for them.
+**One thesis per card** (2026-12-06, Eugene's call): each card leads with a
+single payoff for the reader — the one pairing to try and why it works in
+one line. Everything else either supports the thesis or was cut. Each card
+shows: dish name + creator credit, the thesis in large type, one supporting
+line, a single hero pair with its shared-molecule count, and at most one
+action line (a lever: a swap or add that moves a score). Scores appear only
+when they ARE the thesis — Kylie's both-high D/N. Gaps and honesty notes
+survive as small print at the foot of the card, never hidden, never the
+headline. Phase 2 breakdowns (Doritos, Heinz, soy sauce) are pairwise-only
+and say so in the footnote — no D/N scores invented for them.
 
 ## Cards
 
-| Card | D | N | Both-high |
-|---|---|---|---|
-| Maangchi Bulgogi Stew | 69.5 (strong) | 53.4 | No |
-| Kylie High-Fiber Rice | 110.4 (exceptional) | 65.4 | **Yes** |
-| HBH Sun-Dried Tomato Chicken & Orzo | 70.5 (strong) | 51.5 | No |
-| Doritos Nacho Cheese | — (pairwise only) | — | — |
-| Heinz Tomato Ketchup | — (pairwise only) | — | — |
-| Soy Sauce (Kikkoman) | — (pairwise only) | — | — |
+| Card | Thesis | Key number |
+|---|---|---|
+| Kylie High-Fiber Rice | The first recipe that's both delicious AND nutritious | D 110.4 · N 65.4; +10 g ginger → D 114.0 |
+| Maangchi Bulgogi Stew | The vegetables make the stew — not the beef | Black pepper ∩ carrot 135 |
+| HBH Sun-Dried Tomato Chicken & Orzo | The cream adds fat, not flavor | Cream → whole milk: sat fat 54.8 g → 4.4 g |
+| Doritos Nacho Cheese | It's not the cheese — the allium–tomato web makes Doritos taste like Doritos | Corn ∩ tomato 130; corn ∩ cheddar only 49 |
+| Heinz Tomato Ketchup | Onion — not vinegar — is ketchup's real partner | Tomato ∩ onion 118 vs tomato ∩ vinegar 35 |
+| Soy Sauce (Kikkoman) | One pair carries the whole sauce | Soybean ∩ wheat 104; every other pair 4 |
 
 ## Files
 
@@ -27,10 +32,13 @@ pairwise-only and say so on the card — no D/N scores invented for them.
 - `*.png` — rendered 1080×1350 PNGs. **Not in this repo**: the GitHub
   connector's snapshot push accepts UTF-8 files only, so PNGs stay local.
   Regenerate with one command (see below); they render identically to the SVGs.
-- `cards.json` — manifest: slug, title, source output file, PNG/SVG names.
+- `cards.json` — manifest: slug, title, thesis, source output file, PNG/SVG names.
 - `../../scripts/render_flavor_cards.py` — the generator. All numbers are
   hard-coded from verified output files (see `source` per card in `cards.json`
   and the docstring); nothing is re-computed or re-rounded at render time.
+  The PNG and SVG renderers share one layout function, so the two formats
+  match by construction; the body (thesis through lever) is vertically
+  centered between the divider and the footnote.
 
 ## Regenerate
 

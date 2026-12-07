@@ -1,26 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">
 <rect width="1080" height="1350" fill="#fdfcf8"/>
-<text x="64" y="82" font-size="25" font-weight="bold" fill="#777777">FLAVOR GRAPH  ·  WHY IT’S DELICIOUS</text>
-<text x="64" y="178" font-size="56" font-weight="bold" fill="#1a1a1a">Heinz Tomato Ketchup</text>
-<text x="64" y="222" font-size="30" fill="#555555">US label breakdown</text>
-<text x="64" y="261" font-size="25" fill="#777777">Published US ingredient list</text>
-<line x1="64" y1="298" x2="1016" y2="298" stroke="#d8d2c4" stroke-width="2"/>
-<text x="64" y="357" font-size="25" font-weight="bold" fill="#1a1a1a">TOP PAIRS — SHARED MOLECULES</text>
-<text x="64" y="404" font-size="29" fill="#1a1a1a">Tomato ∩ Onion</text>
-<rect x="64" y="418" width="842" height="26" fill="#4a7a5b"/>
-<text x="920" y="444" font-size="30" font-weight="bold" fill="#1a1a1a">118</text>
-<text x="64" y="498" font-size="29" fill="#1a1a1a">Tomato ∩ Vinegar</text>
-<rect x="64" y="512" width="249" height="26" fill="#4a7a5b"/>
-<text x="327" y="538" font-size="30" font-weight="bold" fill="#1a1a1a">35</text>
-<text x="64" y="592" font-size="29" fill="#1a1a1a">Vinegar ∩ Onion</text>
-<rect x="64" y="606" width="149" height="26" fill="#4a7a5b"/>
-<text x="227" y="632" font-size="30" font-weight="bold" fill="#1a1a1a">21</text>
-<rect x="64" y="670" width="952" height="84" rx="16" fill="#eef3ee"/>
-<text x="92" y="722" font-size="26" font-weight="bold" fill="#4a7a5b">PAIRWISE BREAKDOWN — counts only, no D/N scores</text>
-<line x1="64" y1="784" x2="1016" y2="784" stroke="#d8d2c4" stroke-width="2"/>
-<text x="64" y="839" font-size="25" font-weight="bold" fill="#1a1a1a">WHY IT’S DELICIOUS</text>
-<text x="64" y="884" font-size="29" fill="#1a1a1a">Onion — not vinegar — is ketchup's strongest partner: 118 vs 35.</text>
-<text x="64" y="946" font-size="24" fill="#777777">Gaps: HFCS, corn syrup, spice, natural flavoring unmapped.</text>
+<text x="64" y="79" font-size="25" font-weight="bold" fill="#777777">FLAVOR GRAPH  ·  WHY IT'S DELICIOUS</text>
+<text x="64" y="156" font-size="56" font-weight="bold" fill="#1a1a1a">Heinz Tomato Ketchup</text>
+<text x="64" y="198" font-size="30" fill="#555555">US label breakdown</text>
+<text x="64" y="239" font-size="25" fill="#777777">Published US ingredient list</text>
+<line x1="64" y1="280" x2="1016" y2="280" stroke="#d8d2c4" stroke-width="2"/>
+<text x="64" y="532" font-size="26" font-weight="bold" fill="#c98a2d">THE POINT</text>
+<text x="64" y="610" font-size="60" font-weight="bold" fill="#1a1a1a">Onion — not vinegar — is</text>
+<text x="64" y="682" font-size="60" font-weight="bold" fill="#1a1a1a">ketchup's real partner.</text>
+<text x="64" y="742" font-size="32" fill="#1a1a1a">Tomato ∩ onion share 118 molecules. Tomato ∩ vinegar</text>
+<text x="64" y="786" font-size="32" fill="#1a1a1a">share just 35.</text>
+<text x="64" y="858" font-size="26" font-weight="bold" fill="#1a1a1a">THE PAIR TO TRY</text>
+<text x="64" y="913" font-size="36" fill="#1a1a1a">Tomato ∩ Onion</text>
+<rect x="64" y="932" width="822" height="36" fill="#4a7a5b"/>
+<text x="902" y="971" font-size="46" font-weight="bold" fill="#1a1a1a">118</text>
+<text x="64" y="1226" font-size="22" fill="#777777">Pairwise breakdown — counts only, no D/N scores. Gaps: HFCS, corn syrup, spice,</text>
+<text x="64" y="1256" font-size="22" fill="#777777">natural flavoring unmapped.</text>
 <text x="64" y="1292" font-size="20" fill="#777777">Counts only — FlavorDB has no OAV data. Deterministic DB lookups + set intersections.</text>
 <text x="64" y="1320" font-size="20" fill="#777777">Source: FlavorDB (CC BY-NC-SA 3.0, research use) + USDA FoodData Central.</text>
 </svg>
