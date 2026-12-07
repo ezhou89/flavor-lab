@@ -1,0 +1,272 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="922" height="962" viewBox="0 0 922 962" font-family="Helvetica, Arial, sans-serif">
+<rect width="922" height="962" fill="#fdfcf8"/>
+<text x="40" y="60" font-size="34" font-weight="bold" fill="#1a1a1a">Maangchi Bulgogi-jeongol — pairwise shared molecules</text>
+<text x="40" y="92" font-size="17" fill="#555">Cell = shared-molecule count between the two ingredients, computed from the local FlavorDB snapshot.</text>
+<text x="40" y="116" font-size="17" fill="#555">Counts only — FlavorDB has no odor-activity (OAV) data, so this is overlap, not perceived strength.</text>
+<text x="40" y="140" font-size="17" fill="#555">Diagonal (grey) = the ingredient's own molecule count. † = thin entity (&lt;10 molecules) — flagged, not headlined.</text>
+<text x="232" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 232 180)">Beef tenderloin</text>
+<text x="294" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 294 180)">Soy sauce</text>
+<text x="356" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 356 180)">Garlic</text>
+<text x="418" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 418 180)">Black pepper</text>
+<text x="480" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 480 180)">Sesame oil</text>
+<text x="542" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 542 180)">Napa cabbage</text>
+<text x="604" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 604 180)">Mushroom</text>
+<text x="666" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 666 180)">Carrot</text>
+<text x="728" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 728 180)">Green onion</text>
+<text x="790" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 790 180)">Kelp (in stock)</text>
+<text x="852" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 852 180)">Chrysanthemum greens</text>
+<text x="190" y="229" font-size="16" fill="#222" text-anchor="end">Beef tenderloin</text>
+<rect x="200" y="190" width="62" height="62" fill="#e3e0d8"/>
+<text x="231" y="229" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">92</text>
+<rect x="262" y="190" width="62" height="62" fill="#f0e4cf"/>
+<text x="293" y="229" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<rect x="324" y="190" width="62" height="62" fill="#eee0c7"/>
+<text x="355" y="229" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">14</text>
+<rect x="386" y="190" width="62" height="62" fill="#eddec4"/>
+<text x="417" y="229" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">17</text>
+<rect x="448" y="190" width="62" height="62" fill="#eedfc5"/>
+<text x="479" y="229" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">16</text>
+<rect x="510" y="190" width="62" height="62" fill="#ecdcbf"/>
+<text x="541" y="229" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">22</text>
+<rect x="572" y="190" width="62" height="62" fill="#e8d2af"/>
+<text x="603" y="229" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">41</text>
+<rect x="634" y="190" width="62" height="62" fill="#ecdcbf"/>
+<text x="665" y="229" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">22</text>
+<rect x="696" y="190" width="62" height="62" fill="#efe2cb"/>
+<text x="727" y="229" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">9</text>
+<rect x="758" y="190" width="62" height="62" fill="#eee1c8"/>
+<text x="789" y="229" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">12</text>
+<rect x="820" y="190" width="62" height="62" fill="#efe2cb"/>
+<text x="851" y="229" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">9</text>
+<text x="190" y="291" font-size="16" fill="#222" text-anchor="end">Soy sauce</text>
+<rect x="200" y="252" width="62" height="62" fill="#f0e4cf"/>
+<text x="231" y="291" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<rect x="262" y="252" width="62" height="62" fill="#e3e0d8"/>
+<text x="293" y="291" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">19</text>
+<rect x="324" y="252" width="62" height="62" fill="#efe2cb"/>
+<text x="355" y="291" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">9</text>
+<rect x="386" y="252" width="62" height="62" fill="#efe2cb"/>
+<text x="417" y="291" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">9</text>
+<rect x="448" y="252" width="62" height="62" fill="#efe2ca"/>
+<text x="479" y="291" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">10</text>
+<rect x="510" y="252" width="62" height="62" fill="#efe1c9"/>
+<text x="541" y="291" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">11</text>
+<rect x="572" y="252" width="62" height="62" fill="#eee1c8"/>
+<text x="603" y="291" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">12</text>
+<rect x="634" y="252" width="62" height="62" fill="#efe2ca"/>
+<text x="665" y="291" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">10</text>
+<rect x="696" y="252" width="62" height="62" fill="#f0e3cd"/>
+<text x="727" y="291" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">7</text>
+<rect x="758" y="252" width="62" height="62" fill="#f0e3cd"/>
+<text x="789" y="291" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">7</text>
+<rect x="820" y="252" width="62" height="62" fill="#f0e3cd"/>
+<text x="851" y="291" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">7</text>
+<text x="190" y="353" font-size="16" fill="#222" text-anchor="end">Garlic</text>
+<rect x="200" y="314" width="62" height="62" fill="#eee0c7"/>
+<text x="231" y="353" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">14</text>
+<rect x="262" y="314" width="62" height="62" fill="#efe2cb"/>
+<text x="293" y="353" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">9</text>
+<rect x="324" y="314" width="62" height="62" fill="#e3e0d8"/>
+<text x="355" y="353" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">143</text>
+<rect x="386" y="314" width="62" height="62" fill="#c07d26"/>
+<text x="417" y="353" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">101</text>
+<rect x="448" y="314" width="62" height="62" fill="#c28028"/>
+<text x="479" y="353" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">98</text>
+<rect x="510" y="314" width="62" height="62" fill="#bc7823"/>
+<text x="541" y="353" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">106</text>
+<rect x="572" y="314" width="62" height="62" fill="#be7b25"/>
+<text x="603" y="353" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">103</text>
+<rect x="634" y="314" width="62" height="62" fill="#bc7823"/>
+<text x="665" y="353" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">106</text>
+<rect x="696" y="314" width="62" height="62" fill="#c5842a"/>
+<text x="727" y="353" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">94</text>
+<rect x="758" y="314" width="62" height="62" fill="#c5842a"/>
+<text x="789" y="353" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">94</text>
+<rect x="820" y="314" width="62" height="62" fill="#c5852a"/>
+<text x="851" y="353" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<text x="190" y="415" font-size="16" fill="#222" text-anchor="end">Black pepper</text>
+<rect x="200" y="376" width="62" height="62" fill="#eddec4"/>
+<text x="231" y="415" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">17</text>
+<rect x="262" y="376" width="62" height="62" fill="#efe2cb"/>
+<text x="293" y="415" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">9</text>
+<rect x="324" y="376" width="62" height="62" fill="#c07d26"/>
+<text x="355" y="415" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">101</text>
+<rect x="386" y="376" width="62" height="62" fill="#e3e0d8"/>
+<text x="417" y="415" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">223</text>
+<rect x="448" y="376" width="62" height="62" fill="#c48329"/>
+<text x="479" y="415" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">95</text>
+<rect x="510" y="376" width="62" height="62" fill="#bc7823"/>
+<text x="541" y="415" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">106</text>
+<rect x="572" y="376" width="62" height="62" fill="#bc7823"/>
+<text x="603" y="415" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">106</text>
+<rect x="634" y="376" width="62" height="62" fill="#a85c14"/>
+<text x="665" y="415" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">135</text>
+<rect x="696" y="376" width="62" height="62" fill="#c5842a"/>
+<text x="727" y="415" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">94</text>
+<rect x="758" y="376" width="62" height="62" fill="#c5852a"/>
+<text x="789" y="415" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<rect x="820" y="376" width="62" height="62" fill="#c5852a"/>
+<text x="851" y="415" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<text x="190" y="477" font-size="16" fill="#222" text-anchor="end">Sesame oil</text>
+<rect x="200" y="438" width="62" height="62" fill="#eedfc5"/>
+<text x="231" y="477" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">16</text>
+<rect x="262" y="438" width="62" height="62" fill="#efe2ca"/>
+<text x="293" y="477" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">10</text>
+<rect x="324" y="438" width="62" height="62" fill="#c28028"/>
+<text x="355" y="477" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">98</text>
+<rect x="386" y="438" width="62" height="62" fill="#c48329"/>
+<text x="417" y="477" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">95</text>
+<rect x="448" y="438" width="62" height="62" fill="#e3e0d8"/>
+<text x="479" y="477" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">130</text>
+<rect x="510" y="438" width="62" height="62" fill="#c07e27"/>
+<text x="541" y="477" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">100</text>
+<rect x="572" y="438" width="62" height="62" fill="#b87220"/>
+<text x="603" y="477" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">112</text>
+<rect x="634" y="438" width="62" height="62" fill="#bf7c25"/>
+<text x="665" y="477" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">102</text>
+<rect x="696" y="438" width="62" height="62" fill="#c5852a"/>
+<text x="727" y="477" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<rect x="758" y="438" width="62" height="62" fill="#c48329"/>
+<text x="789" y="477" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">95</text>
+<rect x="820" y="438" width="62" height="62" fill="#c5852a"/>
+<text x="851" y="477" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<text x="190" y="539" font-size="16" fill="#222" text-anchor="end">Napa cabbage</text>
+<rect x="200" y="500" width="62" height="62" fill="#ecdcbf"/>
+<text x="231" y="539" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">22</text>
+<rect x="262" y="500" width="62" height="62" fill="#efe1c9"/>
+<text x="293" y="539" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">11</text>
+<rect x="324" y="500" width="62" height="62" fill="#bc7823"/>
+<text x="355" y="539" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">106</text>
+<rect x="386" y="500" width="62" height="62" fill="#bc7823"/>
+<text x="417" y="539" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">106</text>
+<rect x="448" y="500" width="62" height="62" fill="#c07e27"/>
+<text x="479" y="539" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">100</text>
+<rect x="510" y="500" width="62" height="62" fill="#e3e0d8"/>
+<text x="541" y="539" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">173</text>
+<rect x="572" y="500" width="62" height="62" fill="#ba7522"/>
+<text x="603" y="539" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">109</text>
+<rect x="634" y="500" width="62" height="62" fill="#b46d1d"/>
+<text x="665" y="539" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">118</text>
+<rect x="696" y="500" width="62" height="62" fill="#c5842a"/>
+<text x="727" y="539" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">94</text>
+<rect x="758" y="500" width="62" height="62" fill="#c5842a"/>
+<text x="789" y="539" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">94</text>
+<rect x="820" y="500" width="62" height="62" fill="#c5852a"/>
+<text x="851" y="539" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<text x="190" y="601" font-size="16" fill="#222" text-anchor="end">Mushroom</text>
+<rect x="200" y="562" width="62" height="62" fill="#e8d2af"/>
+<text x="231" y="601" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">41</text>
+<rect x="262" y="562" width="62" height="62" fill="#eee1c8"/>
+<text x="293" y="601" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">12</text>
+<rect x="324" y="562" width="62" height="62" fill="#be7b25"/>
+<text x="355" y="601" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">103</text>
+<rect x="386" y="562" width="62" height="62" fill="#bc7823"/>
+<text x="417" y="601" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">106</text>
+<rect x="448" y="562" width="62" height="62" fill="#b87220"/>
+<text x="479" y="601" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">112</text>
+<rect x="510" y="562" width="62" height="62" fill="#ba7522"/>
+<text x="541" y="601" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">109</text>
+<rect x="572" y="562" width="62" height="62" fill="#e3e0d8"/>
+<text x="603" y="601" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">227</text>
+<rect x="634" y="562" width="62" height="62" fill="#bb7622"/>
+<text x="665" y="601" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">108</text>
+<rect x="696" y="562" width="62" height="62" fill="#c5852a"/>
+<text x="727" y="601" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<rect x="758" y="562" width="62" height="62" fill="#c07e27"/>
+<text x="789" y="601" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">100</text>
+<rect x="820" y="562" width="62" height="62" fill="#c5852a"/>
+<text x="851" y="601" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<text x="190" y="663" font-size="16" fill="#222" text-anchor="end">Carrot</text>
+<rect x="200" y="624" width="62" height="62" fill="#ecdcbf"/>
+<text x="231" y="663" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">22</text>
+<rect x="262" y="624" width="62" height="62" fill="#efe2ca"/>
+<text x="293" y="663" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">10</text>
+<rect x="324" y="624" width="62" height="62" fill="#bc7823"/>
+<text x="355" y="663" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">106</text>
+<rect x="386" y="624" width="62" height="62" fill="#a85c14"/>
+<text x="417" y="663" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">135</text>
+<rect x="448" y="624" width="62" height="62" fill="#bf7c25"/>
+<text x="479" y="663" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">102</text>
+<rect x="510" y="624" width="62" height="62" fill="#b46d1d"/>
+<text x="541" y="663" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">118</text>
+<rect x="572" y="624" width="62" height="62" fill="#bb7622"/>
+<text x="603" y="663" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">108</text>
+<rect x="634" y="624" width="62" height="62" fill="#e3e0d8"/>
+<text x="665" y="663" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">191</text>
+<rect x="696" y="624" width="62" height="62" fill="#c5842a"/>
+<text x="727" y="663" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">94</text>
+<rect x="758" y="624" width="62" height="62" fill="#c5842a"/>
+<text x="789" y="663" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">94</text>
+<rect x="820" y="624" width="62" height="62" fill="#c5852a"/>
+<text x="851" y="663" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<text x="190" y="725" font-size="16" fill="#222" text-anchor="end">Green onion</text>
+<rect x="200" y="686" width="62" height="62" fill="#efe2cb"/>
+<text x="231" y="725" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">9</text>
+<rect x="262" y="686" width="62" height="62" fill="#f0e3cd"/>
+<text x="293" y="725" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">7</text>
+<rect x="324" y="686" width="62" height="62" fill="#c5842a"/>
+<text x="355" y="725" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">94</text>
+<rect x="386" y="686" width="62" height="62" fill="#c5842a"/>
+<text x="417" y="725" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">94</text>
+<rect x="448" y="686" width="62" height="62" fill="#c5852a"/>
+<text x="479" y="725" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<rect x="510" y="686" width="62" height="62" fill="#c5842a"/>
+<text x="541" y="725" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">94</text>
+<rect x="572" y="686" width="62" height="62" fill="#c5852a"/>
+<text x="603" y="725" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<rect x="634" y="686" width="62" height="62" fill="#c5842a"/>
+<text x="665" y="725" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">94</text>
+<rect x="696" y="686" width="62" height="62" fill="#e3e0d8"/>
+<text x="727" y="725" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">94</text>
+<rect x="758" y="686" width="62" height="62" fill="#c5852a"/>
+<text x="789" y="725" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<rect x="820" y="686" width="62" height="62" fill="#c5852a"/>
+<text x="851" y="725" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<text x="190" y="787" font-size="16" fill="#222" text-anchor="end">Kelp (in stock)</text>
+<rect x="200" y="748" width="62" height="62" fill="#eee1c8"/>
+<text x="231" y="787" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">12</text>
+<rect x="262" y="748" width="62" height="62" fill="#f0e3cd"/>
+<text x="293" y="787" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">7</text>
+<rect x="324" y="748" width="62" height="62" fill="#c5842a"/>
+<text x="355" y="787" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">94</text>
+<rect x="386" y="748" width="62" height="62" fill="#c5852a"/>
+<text x="417" y="787" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<rect x="448" y="748" width="62" height="62" fill="#c48329"/>
+<text x="479" y="787" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">95</text>
+<rect x="510" y="748" width="62" height="62" fill="#c5842a"/>
+<text x="541" y="787" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">94</text>
+<rect x="572" y="748" width="62" height="62" fill="#c07e27"/>
+<text x="603" y="787" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">100</text>
+<rect x="634" y="748" width="62" height="62" fill="#c5842a"/>
+<text x="665" y="787" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">94</text>
+<rect x="696" y="748" width="62" height="62" fill="#c5852a"/>
+<text x="727" y="787" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<rect x="758" y="748" width="62" height="62" fill="#e3e0d8"/>
+<text x="789" y="787" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">104</text>
+<rect x="820" y="748" width="62" height="62" fill="#c5852a"/>
+<text x="851" y="787" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<text x="190" y="849" font-size="16" fill="#222" text-anchor="end">Chrysanthemum greens</text>
+<rect x="200" y="810" width="62" height="62" fill="#efe2cb"/>
+<text x="231" y="849" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">9</text>
+<rect x="262" y="810" width="62" height="62" fill="#f0e3cd"/>
+<text x="293" y="849" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">7</text>
+<rect x="324" y="810" width="62" height="62" fill="#c5852a"/>
+<text x="355" y="849" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<rect x="386" y="810" width="62" height="62" fill="#c5852a"/>
+<text x="417" y="849" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<rect x="448" y="810" width="62" height="62" fill="#c5852a"/>
+<text x="479" y="849" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<rect x="510" y="810" width="62" height="62" fill="#c5852a"/>
+<text x="541" y="849" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<rect x="572" y="810" width="62" height="62" fill="#c5852a"/>
+<text x="603" y="849" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<rect x="634" y="810" width="62" height="62" fill="#c5852a"/>
+<text x="665" y="849" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<rect x="696" y="810" width="62" height="62" fill="#c5852a"/>
+<text x="727" y="849" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<rect x="758" y="810" width="62" height="62" fill="#c5852a"/>
+<text x="789" y="849" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">93</text>
+<rect x="820" y="810" width="62" height="62" fill="#e3e0d8"/>
+<text x="851" y="849" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">93</text>
+<text x="40" y="922" font-size="15" fill="#555">D-mean 69.5 (strong) · D-weighted 56.4 · top Black pepper∩Carrot=135 · N-index 53.4 · both-high: False</text>
+</svg>

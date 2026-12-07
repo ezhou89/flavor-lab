@@ -89,3 +89,15 @@
 {"date": "2026-12-07", "source": "One Skillet Creamy Sun-Dried Tomato Chicken and Orzo", "ingredient": "Red pepper flakes", "category": "thin", "entity": "Red pepper flakes", "molecules": 3}
 {"date": "2026-12-07", "source": "One Skillet Creamy Sun-Dried Tomato Chicken and Orzo", "ingredient": "Kosher salt", "category": "thin", "entity": "Kosher salt", "molecules": 4}
 {"date": "2026-12-07", "source": "One Skillet Creamy Sun-Dried Tomato Chicken and Orzo", "ingredient": "Heavy cream", "category": "thin", "entity": "Heavy cream", "molecules": 5}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "beef tenderloin", "category": "unmapped"}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "fish sauce", "category": "unmapped"}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "egg", "category": "unmapped"}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "soy sauce", "category": "fuzzy", "candidates": ["Soybean Sauce"]}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "black pepper", "category": "fuzzy", "candidates": ["Black bear"]}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "sesame oil", "category": "fuzzy", "candidates": ["Sesame"]}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "napa cabbage", "category": "fuzzy", "candidates": ["Swamp cabbage", "Cabbage"]}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "green onion", "category": "fuzzy", "candidates": ["redskin onion", "Welsh onion"]}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "chicken broth", "category": "fuzzy", "candidates": ["Chicken"]}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "sugar", "category": "thin", "entity": "Sugar", "molecules": 5}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "anchovy", "category": "thin", "entity": "Anchovy", "molecules": 3}
+{"date": "2026-12-07", "source": "Maangchi bulgogi-jeongol breakdown 2026-12-06", "ingredient": "beef tenderloin", "category": "resolved", "entity": "Beef (270)", "kind": "generic", "note": "supersedes earlier unmapped entry from recipe-mode run"}

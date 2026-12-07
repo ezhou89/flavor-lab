@@ -1,0 +1,465 @@
+{
+  "recipe": "Bulgogi stew (Bulgogi-jeongol)",
+  "source": "Maangchi (Emily Kim), https://www.maangchi.com/recipe/bulgogi-jeongol",
+  "servings": 2,
+  "d_mean": 69.5,
+  "d_weighted": 56.4,
+  "d_band": "strong",
+  "d_top": [
+    "Black pepper",
+    "Carrot",
+    135
+  ],
+  "d_ingredients": [
+    [
+      "Beef tenderloin",
+      270,
+      227,
+      "generic",
+      92
+    ],
+    [
+      "Soy sauce",
+      291,
+      30,
+      "form-variant",
+      19
+    ],
+    [
+      "Garlic",
+      259,
+      9,
+      "exact",
+      143
+    ],
+    [
+      "Black pepper",
+      339,
+      0.6,
+      "generic",
+      223
+    ],
+    [
+      "Sesame oil",
+      299,
+      9,
+      "form-variant",
+      130
+    ],
+    [
+      "Napa cabbage",
+      353,
+      180,
+      "generic",
+      173
+    ],
+    [
+      "Mushroom",
+      246,
+      150,
+      "exact",
+      227
+    ],
+    [
+      "Carrot",
+      368,
+      60,
+      "exact",
+      191
+    ],
+    [
+      "Green onion",
+      472,
+      110,
+      "generic",
+      94
+    ],
+    [
+      "Kelp (in stock)",
+      137,
+      4.1,
+      "exact",
+      104
+    ],
+    [
+      "Chrysanthemum greens",
+      535,
+      30,
+      "exact",
+      93
+    ]
+  ],
+  "participation": 91.0,
+  "thin": [
+    [
+      "Sugar",
+      781,
+      5
+    ],
+    [
+      "Anchovy (in stock)",
+      720,
+      3
+    ]
+  ],
+  "unmapped": [
+    [
+      "Fish sauce",
+      "unmapped"
+    ]
+  ],
+  "pairs": [
+    [
+      "Beef tenderloin",
+      "Soy sauce",
+      5
+    ],
+    [
+      "Beef tenderloin",
+      "Garlic",
+      14
+    ],
+    [
+      "Beef tenderloin",
+      "Black pepper",
+      17
+    ],
+    [
+      "Beef tenderloin",
+      "Sesame oil",
+      16
+    ],
+    [
+      "Beef tenderloin",
+      "Napa cabbage",
+      22
+    ],
+    [
+      "Beef tenderloin",
+      "Mushroom",
+      41
+    ],
+    [
+      "Beef tenderloin",
+      "Carrot",
+      22
+    ],
+    [
+      "Beef tenderloin",
+      "Green onion",
+      9
+    ],
+    [
+      "Beef tenderloin",
+      "Kelp (in stock)",
+      12
+    ],
+    [
+      "Beef tenderloin",
+      "Chrysanthemum greens",
+      9
+    ],
+    [
+      "Soy sauce",
+      "Garlic",
+      9
+    ],
+    [
+      "Soy sauce",
+      "Black pepper",
+      9
+    ],
+    [
+      "Soy sauce",
+      "Sesame oil",
+      10
+    ],
+    [
+      "Soy sauce",
+      "Napa cabbage",
+      11
+    ],
+    [
+      "Soy sauce",
+      "Mushroom",
+      12
+    ],
+    [
+      "Soy sauce",
+      "Carrot",
+      10
+    ],
+    [
+      "Soy sauce",
+      "Green onion",
+      7
+    ],
+    [
+      "Soy sauce",
+      "Kelp (in stock)",
+      7
+    ],
+    [
+      "Soy sauce",
+      "Chrysanthemum greens",
+      7
+    ],
+    [
+      "Garlic",
+      "Black pepper",
+      101
+    ],
+    [
+      "Garlic",
+      "Sesame oil",
+      98
+    ],
+    [
+      "Garlic",
+      "Napa cabbage",
+      106
+    ],
+    [
+      "Garlic",
+      "Mushroom",
+      103
+    ],
+    [
+      "Garlic",
+      "Carrot",
+      106
+    ],
+    [
+      "Garlic",
+      "Green onion",
+      94
+    ],
+    [
+      "Garlic",
+      "Kelp (in stock)",
+      94
+    ],
+    [
+      "Garlic",
+      "Chrysanthemum greens",
+      93
+    ],
+    [
+      "Black pepper",
+      "Sesame oil",
+      95
+    ],
+    [
+      "Black pepper",
+      "Napa cabbage",
+      106
+    ],
+    [
+      "Black pepper",
+      "Mushroom",
+      106
+    ],
+    [
+      "Black pepper",
+      "Carrot",
+      135
+    ],
+    [
+      "Black pepper",
+      "Green onion",
+      94
+    ],
+    [
+      "Black pepper",
+      "Kelp (in stock)",
+      93
+    ],
+    [
+      "Black pepper",
+      "Chrysanthemum greens",
+      93
+    ],
+    [
+      "Sesame oil",
+      "Napa cabbage",
+      100
+    ],
+    [
+      "Sesame oil",
+      "Mushroom",
+      112
+    ],
+    [
+      "Sesame oil",
+      "Carrot",
+      102
+    ],
+    [
+      "Sesame oil",
+      "Green onion",
+      93
+    ],
+    [
+      "Sesame oil",
+      "Kelp (in stock)",
+      95
+    ],
+    [
+      "Sesame oil",
+      "Chrysanthemum greens",
+      93
+    ],
+    [
+      "Napa cabbage",
+      "Mushroom",
+      109
+    ],
+    [
+      "Napa cabbage",
+      "Carrot",
+      118
+    ],
+    [
+      "Napa cabbage",
+      "Green onion",
+      94
+    ],
+    [
+      "Napa cabbage",
+      "Kelp (in stock)",
+      94
+    ],
+    [
+      "Napa cabbage",
+      "Chrysanthemum greens",
+      93
+    ],
+    [
+      "Mushroom",
+      "Carrot",
+      108
+    ],
+    [
+      "Mushroom",
+      "Green onion",
+      93
+    ],
+    [
+      "Mushroom",
+      "Kelp (in stock)",
+      100
+    ],
+    [
+      "Mushroom",
+      "Chrysanthemum greens",
+      93
+    ],
+    [
+      "Carrot",
+      "Green onion",
+      94
+    ],
+    [
+      "Carrot",
+      "Kelp (in stock)",
+      94
+    ],
+    [
+      "Carrot",
+      "Chrysanthemum greens",
+      93
+    ],
+    [
+      "Green onion",
+      "Kelp (in stock)",
+      93
+    ],
+    [
+      "Green onion",
+      "Chrysanthemum greens",
+      93
+    ],
+    [
+      "Kelp (in stock)",
+      "Chrysanthemum greens",
+      93
+    ]
+  ],
+  "tofu_pairs": [
+    [
+      "Beef tenderloin",
+      5
+    ],
+    [
+      "Soy sauce",
+      9
+    ],
+    [
+      "Garlic",
+      8
+    ],
+    [
+      "Black pepper",
+      8
+    ],
+    [
+      "Sesame oil",
+      8
+    ],
+    [
+      "Napa cabbage",
+      8
+    ],
+    [
+      "Mushroom",
+      8
+    ],
+    [
+      "Carrot",
+      8
+    ],
+    [
+      "Green onion",
+      6
+    ],
+    [
+      "Kelp (in stock)",
+      6
+    ],
+    [
+      "Chrysanthemum greens",
+      6
+    ]
+  ],
+  "per_serving": {
+    "kcal": 422.0,
+    "protein_g": 29.2,
+    "fat_g": 25.6,
+    "carb_g": 21.1,
+    "fiber_g": 4.8,
+    "sugars_g": 11.6,
+    "sodium_mg": 940.6,
+    "satfat_g": 8.9
+  },
+  "plant_diversity": {
+    "plants": 9,
+    "fungi": 1,
+    "seaweed": 1
+  },
+  "n_components": {
+    "fiber": 17.3,
+    "protein": 58.4,
+    "sodium": 59.1,
+    "satfat": 55.3,
+    "sugars": 76.9
+  },
+  "n_index": 53.4,
+  "both_high": false,
+  "flags": [
+    "Fish sauce: no FDC entry, excluded from nutrition (2 tsp; UNMAPPED, no FDC entry)",
+    "Kelp (in stock): no FDC entry, excluded from nutrition (pro-rata from Maangchi stock recipe (15g per 10-cup batch; 2.75 cups used))",
+    "Anchovy (in stock): no FDC entry, excluded from nutrition (pro-rata from Maangchi stock recipe (~20g per 10-cup batch; 2.75 cups used))",
+    "Chrysanthemum greens (FDC 169995): no USDA value for ['sugars_g', 'satfat_g']",
+    "Anchovy kelp stock: no FDC entry, excluded from nutrition (2.75 cups; N carrier (nutrients stay in strained solids), flagged)"
+  ]
+}
