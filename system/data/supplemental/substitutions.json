@@ -1,0 +1,112 @@
+{
+ "dispositions_no_entity": [
+  {
+   "label": "maltodextrin",
+   "reason": "Non-closable: starch hydrolysate, flavor-inert carrier; no volatile flavor molecules exist to source. Stays a flagged gap with this reason."
+  },
+  {
+   "label": "skimmed milk",
+   "reason": "Native FlavorDB entity 93 EXISTS (5 molecules). Use as-is; thin -> low-information flag. The Phase 2 Skimmed Milk -> Milk substitution is NOT applied."
+  },
+  {
+   "label": "whey",
+   "reason": "Native FlavorDB entity 788 EXISTS (4 molecules). Thin by nature -> low-information, not a gap."
+  },
+  {
+   "label": "salt",
+   "reason": "Thin by nature (genuinely few flavor molecules) -> low-information, not a gap."
+  },
+  {
+   "label": "sugar",
+   "reason": "Thin by nature -> low-information, not a gap. Note: FlavorDB Sugar entity 781 has 5 molecules (betaine, thiamine, heptanoic acid...), not sucrose."
+  },
+  {
+   "label": "scallion",
+   "reason": "Degenerate: resolves to native Welsh onion entity 472 (94 molecules, synonyms include Scallion/Spring onion); all 94 molecules also occur in ginger/garlic/rice. Disambiguation, not more molecules."
+  },
+  {
+   "label": "spice",
+   "reason": "Permanent gap: proprietary black box on labels; no database can resolve it."
+  },
+  {
+   "label": "natural flavoring",
+   "reason": "Permanent gap: proprietary black box on labels."
+  },
+  {
+   "label": "colors",
+   "reason": "Permanent gap: colorants are not flavor molecules."
+  }
+ ],
+ "layer_version": "supp-2026-12-06-v1",
+ "substitutions": [
+  {
+   "aliases": [
+    "bell peppers",
+    "green bell pepper",
+    "red bell pepper",
+    "yellow bell pepper"
+   ],
+   "kind": "substituted entity",
+   "label": "bell pepper",
+   "resolved_entity_id": 362,
+   "resolved_name": "Capsicum",
+   "source_ref": "FlavorDB entity 362 (Capsicum, 218 molecules) as genus-level stand-in for Capsicum annuum bell pepper; no bell-pepper entity exists in FlavorDB"
+  },
+  {
+   "aliases": [],
+   "kind": "alias (spelling variant)",
+   "label": "skim milk",
+   "resolved_entity_id": 93,
+   "resolved_name": "Skimmed Milk",
+   "source_ref": "Same food, spelling variant of native FlavorDB entity 93 (Skimmed Milk, 5 molecules)"
+  },
+  {
+   "aliases": [],
+   "kind": "form variant (powder)",
+   "label": "tomato powder",
+   "resolved_entity_id": 364,
+   "resolved_name": "Tomato",
+   "source_ref": "Same food dehydrated; molecule set is the Tomato entity 364 set (label form, not a different food)"
+  },
+  {
+   "aliases": [],
+   "kind": "form variant (powder)",
+   "label": "onion powder",
+   "resolved_entity_id": 348,
+   "resolved_name": "Onion",
+   "source_ref": "Same food dehydrated; molecule set is the Onion entity 348 set"
+  },
+  {
+   "aliases": [],
+   "kind": "form variant (powder)",
+   "label": "garlic powder",
+   "resolved_entity_id": 259,
+   "resolved_name": "Garlic",
+   "source_ref": "Same food dehydrated; molecule set is the Garlic entity 259 set"
+  },
+  {
+   "aliases": [],
+   "kind": "form variant (concentrate)",
+   "label": "tomato concentrate",
+   "resolved_entity_id": 364,
+   "resolved_name": "Tomato",
+   "source_ref": "Same food concentrated; molecule set is the Tomato entity 364 set"
+  },
+  {
+   "aliases": [],
+   "kind": "form variant",
+   "label": "distilled vinegar",
+   "resolved_entity_id": 322,
+   "resolved_name": "Vinegar",
+   "source_ref": "Same food; molecule set is the Vinegar entity 322 set"
+  },
+  {
+   "aliases": [],
+   "kind": "alias (plural)",
+   "label": "soybeans",
+   "resolved_entity_id": 289,
+   "resolved_name": "Soybean",
+   "source_ref": "Same food, plural of native FlavorDB entity 289 (Soybean)"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="506" height="616" viewBox="0 0 506 616" font-family="Helvetica, Arial, sans-serif">
+<rect width="506" height="616" fill="#fdfcf8"/>
+<text x="40" y="60" font-size="34" font-weight="bold" fill="#1a1a1a">Heinz Ketchup (US) — pairwise shared molecules</text>
+<text x="40" y="92" font-size="17" fill="#555">Cell = shared-molecule count between the two ingredients, computed from the local FlavorDB snapshot.</text>
+<text x="40" y="116" font-size="17" fill="#555">Counts only — FlavorDB has no odor-activity (OAV) data, so this is overlap, not perceived strength.</text>
+<text x="40" y="140" font-size="17" fill="#555">Diagonal (grey) = the ingredient's own molecule count. † = thin entity (&lt;10 molecules) — flagged, not headlined.</text>
+<text x="242" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 242 180)">Tomato</text>
+<text x="306" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 306 180)">Vinegar</text>
+<text x="370" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 370 180)">Salt †</text>
+<text x="434" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 434 180)">Onion</text>
+<text x="200" y="228" font-size="16" fill="#222" text-anchor="end">Tomato</text>
+<rect x="210" y="190" width="62" height="62" fill="#e3e0d8"/>
+<text x="241" y="229" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">271</text>
+<rect x="274" y="190" width="62" height="62" fill="#e6cda5"/>
+<text x="305" y="229" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">35</text>
+<rect x="338" y="190" width="62" height="62" fill="#f1e6d3"/>
+<text x="369" y="229" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="402" y="190" width="62" height="62" fill="#c98a2d"/>
+<text x="433" y="229" font-size="19" font-weight="bold" fill="#fff" text-anchor="middle">118</text>
+<text x="200" y="292" font-size="16" fill="#222" text-anchor="end">Vinegar</text>
+<rect x="210" y="254" width="62" height="62" fill="#e6cda5"/>
+<text x="241" y="293" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">35</text>
+<rect x="274" y="254" width="62" height="62" fill="#e3e0d8"/>
+<text x="305" y="293" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">49</text>
+<rect x="338" y="254" width="62" height="62" fill="#f1e6d3"/>
+<text x="369" y="293" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="402" y="254" width="62" height="62" fill="#ebd8ba"/>
+<text x="433" y="293" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">21</text>
+<text x="200" y="356" font-size="16" fill="#222" text-anchor="end">Salt †</text>
+<rect x="210" y="318" width="62" height="62" fill="#f1e6d3"/>
+<text x="241" y="357" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="274" y="318" width="62" height="62" fill="#f1e6d3"/>
+<text x="305" y="357" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="338" y="318" width="62" height="62" fill="#e3e0d8"/>
+<text x="369" y="357" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">4</text>
+<rect x="402" y="318" width="62" height="62" fill="#f2e9d7"/>
+<text x="433" y="357" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<text x="200" y="420" font-size="16" fill="#222" text-anchor="end">Onion</text>
+<rect x="210" y="382" width="62" height="62" fill="#c98a2d"/>
+<text x="241" y="421" font-size="19" font-weight="bold" fill="#fff" text-anchor="middle">118</text>
+<rect x="274" y="382" width="62" height="62" fill="#ebd8ba"/>
+<text x="305" y="421" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">21</text>
+<rect x="338" y="382" width="62" height="62" fill="#f2e9d7"/>
+<text x="369" y="421" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="402" y="382" width="62" height="62" fill="#e3e0d8"/>
+<text x="433" y="421" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">180</text>
+<text x="40" y="491" font-size="15" fill="#777">Unmapped label items (gaps, not guessed): high fructose corn syrup, corn syrup, spice (unspecified), natural flavoring.</text>
+<text x="40" y="517" font-size="15" fill="#777">Source: FlavorDB (CC BY-NC-SA 3.0, research use) · local snapshot 2026-12-04 · deterministic set intersections</text>
+</svg>

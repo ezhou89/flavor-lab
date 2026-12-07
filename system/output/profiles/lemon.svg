@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" font-family="Helvetica, Arial, sans-serif">
+<rect width="1200" height="800" fill="#fdfcf8"/>
+<text x="60" y="70" font-size="40" font-weight="bold" fill="#1a1a1a">Lemon</text>
+<text x="60" y="105" font-size="20" fill="#555">FlavorDB entity 240 · 193 molecules · source: FlavorDB (CC BY-NC-SA 3.0, research use)</text>
+<text x="60" y="155" font-size="24" font-weight="bold" fill="#1a1a1a">Top flavor descriptors</text>
+<text x="60" y="182" font-size="15" fill="#777">Bar = number of this ingredient's molecules carrying the descriptor in FlavorDB. Frequency, NOT odor-activity (OAV) — FlavorDB has no OAV data.</text>
+<text x="60" y="222" font-size="17" fill="#222">green</text>
+<rect x="300" y="205" width="420" height="20" fill="#c98a2d"/>
+<text x="730" y="222" font-size="16" fill="#444">63</text>
+<text x="60" y="252" font-size="17" fill="#222">sweet</text>
+<rect x="300" y="235" width="386" height="20" fill="#c98a2d"/>
+<text x="696" y="252" font-size="16" fill="#444">58</text>
+<text x="60" y="282" font-size="17" fill="#222">citrus</text>
+<rect x="300" y="265" width="353" height="20" fill="#c98a2d"/>
+<text x="663" y="282" font-size="16" fill="#444">53</text>
+<text x="60" y="312" font-size="17" fill="#222">bitter</text>
+<rect x="300" y="295" width="346" height="20" fill="#c98a2d"/>
+<text x="656" y="312" font-size="16" fill="#444">52</text>
+<text x="60" y="342" font-size="17" fill="#222">floral</text>
+<rect x="300" y="325" width="333" height="20" fill="#c98a2d"/>
+<text x="643" y="342" font-size="16" fill="#444">50</text>
+<text x="60" y="372" font-size="17" fill="#222">fresh</text>
+<rect x="300" y="355" width="233" height="20" fill="#c98a2d"/>
+<text x="543" y="372" font-size="16" fill="#444">35</text>
+<text x="60" y="402" font-size="17" fill="#222">waxy</text>
+<rect x="300" y="385" width="220" height="20" fill="#c98a2d"/>
+<text x="530" y="402" font-size="16" fill="#444">33</text>
+<text x="60" y="432" font-size="17" fill="#222">woody</text>
+<rect x="300" y="415" width="206" height="20" fill="#c98a2d"/>
+<text x="516" y="432" font-size="16" fill="#444">31</text>
+<text x="60" y="462" font-size="17" fill="#222">herbal</text>
+<rect x="300" y="445" width="173" height="20" fill="#c98a2d"/>
+<text x="483" y="462" font-size="16" fill="#444">26</text>
+<text x="60" y="492" font-size="17" fill="#222">rose</text>
+<rect x="300" y="475" width="173" height="20" fill="#c98a2d"/>
+<text x="483" y="492" font-size="16" fill="#444">26</text>
+<text x="60" y="530" font-size="24" font-weight="bold" fill="#1a1a1a">Strongest pairing partners (shared molecules)</text>
+<text x="60" y="558" font-size="15" fill="#777">Bar = shared-molecule count vs this ingredient, computed from the local DB. Rank among all other entities.</text>
+<text x="60" y="597" font-size="17" fill="#222">Orange (#1/934)</text>
+<rect x="430" y="580" width="420" height="20" fill="#4a7a5b"/>
+<text x="860" y="597" font-size="16" fill="#444">163</text>
+<text x="60" y="627" font-size="17" fill="#222">Mandarin Orange (#2/934)</text>
+<rect x="430" y="610" width="409" height="20" fill="#4a7a5b"/>
+<text x="849" y="627" font-size="16" fill="#444">159</text>
+<text x="60" y="657" font-size="17" fill="#222">Lime (#3/934)</text>
+<rect x="430" y="640" width="371" height="20" fill="#4a7a5b"/>
+<text x="811" y="657" font-size="16" fill="#444">144</text>
+<text x="60" y="687" font-size="17" fill="#222">Ginger (#4/934)</text>
+<rect x="430" y="670" width="368" height="20" fill="#4a7a5b"/>
+<text x="808" y="687" font-size="16" fill="#444">143</text>
+<text x="60" y="717" font-size="17" fill="#222">Pepper (#5/934)</text>
+<rect x="430" y="700" width="365" height="20" fill="#4a7a5b"/>
+<text x="805" y="717" font-size="16" fill="#444">142</text>
+<text x="60" y="747" font-size="17" fill="#222">Celery (#6/934)</text>
+<rect x="430" y="730" width="360" height="20" fill="#4a7a5b"/>
+<text x="800" y="747" font-size="16" fill="#444">140</text>
+<text x="60" y="777" font-size="17" fill="#222">Basil (#7/934)</text>
+<rect x="430" y="760" width="358" height="20" fill="#4a7a5b"/>
+<text x="798" y="777" font-size="16" fill="#444">139</text>
+<text x="60" y="807" font-size="17" fill="#222">Coriander (#8/934)</text>
+<rect x="430" y="790" width="358" height="20" fill="#4a7a5b"/>
+<text x="798" y="807" font-size="16" fill="#444">139</text>
+<text x="60" y="770" font-size="14" fill="#888">Deterministic: all numbers are DB lookups + set intersections. No OAV/strength values exist in FlavorDB — none are shown or implied.</text>
+</svg>

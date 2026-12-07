@@ -1,0 +1,792 @@
+{
+  "recipes": {
+    "High-Fiber Rice with Quinoa, Black Beans & Corn": {
+      "d_mean": 110.4,
+      "d_weighted": 112.4,
+      "d_band": "exceptional",
+      "d_top": [
+        "White rice",
+        "Black beans",
+        132
+      ],
+      "participation": 100.0,
+      "thin": [],
+      "unmapped": [
+        [
+          "Water",
+          "carrier"
+        ]
+      ],
+      "pairs": [
+        [
+          "White rice",
+          "Quinoa",
+          94
+        ],
+        [
+          "White rice",
+          "Black beans",
+          132
+        ],
+        [
+          "White rice",
+          "Corn",
+          132
+        ],
+        [
+          "White rice",
+          "Cilantro",
+          121
+        ],
+        [
+          "White rice",
+          "Lime juice",
+          110
+        ],
+        [
+          "Quinoa",
+          "Black beans",
+          94
+        ],
+        [
+          "Quinoa",
+          "Corn",
+          94
+        ],
+        [
+          "Quinoa",
+          "Cilantro",
+          94
+        ],
+        [
+          "Quinoa",
+          "Lime juice",
+          94
+        ],
+        [
+          "Black beans",
+          "Corn",
+          115
+        ],
+        [
+          "Black beans",
+          "Cilantro",
+          110
+        ],
+        [
+          "Black beans",
+          "Lime juice",
+          106
+        ],
+        [
+          "Corn",
+          "Cilantro",
+          120
+        ],
+        [
+          "Corn",
+          "Lime juice",
+          110
+        ],
+        [
+          "Cilantro",
+          "Lime juice",
+          130
+        ]
+      ],
+      "per_serving": {
+        "kcal": 291.1,
+        "protein_g": 8.7,
+        "fat_g": 2.0,
+        "carb_g": 59.2,
+        "fiber_g": 4.4,
+        "sugars_g": 1.2,
+        "sodium_mg": 46.3,
+        "satfat_g": 0.3
+      },
+      "plant_diversity": 6,
+      "n_components": {
+        "fiber": 15.8,
+        "protein": 17.5,
+        "sodium": 98.0,
+        "satfat": 98.4,
+        "sugars": 97.5
+      },
+      "n_index": 65.4,
+      "both_high": true
+    },
+    "One Skillet Creamy Sun-Dried Tomato Chicken and Orzo": {
+      "d_mean": 70.5,
+      "d_weighted": 38.9,
+      "d_band": "strong",
+      "d_top": [
+        "Oregano",
+        "Black pepper",
+        149
+      ],
+      "participation": 100.0,
+      "thin": [
+        [
+          "Red pepper flakes",
+          833,
+          3
+        ],
+        [
+          "Kosher salt",
+          778,
+          4
+        ],
+        [
+          "Heavy cream",
+          780,
+          5
+        ]
+      ],
+      "unmapped": [
+        [
+          "Olive oil",
+          "unmapped"
+        ]
+      ],
+      "pairs": [
+        [
+          "Chicken breast",
+          "Oregano",
+          18
+        ],
+        [
+          "Chicken breast",
+          "Paprika",
+          29
+        ],
+        [
+          "Chicken breast",
+          "Black pepper",
+          20
+        ],
+        [
+          "Chicken breast",
+          "Butter",
+          49
+        ],
+        [
+          "Chicken breast",
+          "Shallot",
+          18
+        ],
+        [
+          "Chicken breast",
+          "Garlic",
+          19
+        ],
+        [
+          "Chicken breast",
+          "Orzo",
+          14
+        ],
+        [
+          "Chicken breast",
+          "White wine",
+          30
+        ],
+        [
+          "Chicken breast",
+          "Dijon mustard",
+          20
+        ],
+        [
+          "Chicken breast",
+          "Parmesan",
+          48
+        ],
+        [
+          "Chicken breast",
+          "Spinach",
+          21
+        ],
+        [
+          "Chicken breast",
+          "Sun-dried tomatoes",
+          51
+        ],
+        [
+          "Chicken breast",
+          "Lemon juice",
+          25
+        ],
+        [
+          "Oregano",
+          "Paprika",
+          125
+        ],
+        [
+          "Oregano",
+          "Black pepper",
+          149
+        ],
+        [
+          "Oregano",
+          "Butter",
+          29
+        ],
+        [
+          "Oregano",
+          "Shallot",
+          95
+        ],
+        [
+          "Oregano",
+          "Garlic",
+          101
+        ],
+        [
+          "Oregano",
+          "Orzo",
+          94
+        ],
+        [
+          "Oregano",
+          "White wine",
+          38
+        ],
+        [
+          "Oregano",
+          "Dijon mustard",
+          101
+        ],
+        [
+          "Oregano",
+          "Parmesan",
+          30
+        ],
+        [
+          "Oregano",
+          "Spinach",
+          100
+        ],
+        [
+          "Oregano",
+          "Sun-dried tomatoes",
+          117
+        ],
+        [
+          "Oregano",
+          "Lemon juice",
+          136
+        ],
+        [
+          "Paprika",
+          "Black pepper",
+          132
+        ],
+        [
+          "Paprika",
+          "Butter",
+          43
+        ],
+        [
+          "Paprika",
+          "Shallot",
+          95
+        ],
+        [
+          "Paprika",
+          "Garlic",
+          101
+        ],
+        [
+          "Paprika",
+          "Orzo",
+          95
+        ],
+        [
+          "Paprika",
+          "White wine",
+          56
+        ],
+        [
+          "Paprika",
+          "Dijon mustard",
+          102
+        ],
+        [
+          "Paprika",
+          "Parmesan",
+          43
+        ],
+        [
+          "Paprika",
+          "Spinach",
+          106
+        ],
+        [
+          "Paprika",
+          "Sun-dried tomatoes",
+          138
+        ],
+        [
+          "Paprika",
+          "Lemon juice",
+          124
+        ],
+        [
+          "Black pepper",
+          "Butter",
+          28
+        ],
+        [
+          "Black pepper",
+          "Shallot",
+          96
+        ],
+        [
+          "Black pepper",
+          "Garlic",
+          101
+        ],
+        [
+          "Black pepper",
+          "Orzo",
+          95
+        ],
+        [
+          "Black pepper",
+          "White wine",
+          39
+        ],
+        [
+          "Black pepper",
+          "Dijon mustard",
+          100
+        ],
+        [
+          "Black pepper",
+          "Parmesan",
+          33
+        ],
+        [
+          "Black pepper",
+          "Spinach",
+          98
+        ],
+        [
+          "Black pepper",
+          "Sun-dried tomatoes",
+          113
+        ],
+        [
+          "Black pepper",
+          "Lemon juice",
+          142
+        ],
+        [
+          "Butter",
+          "Shallot",
+          22
+        ],
+        [
+          "Butter",
+          "Garlic",
+          26
+        ],
+        [
+          "Butter",
+          "Orzo",
+          22
+        ],
+        [
+          "Butter",
+          "White wine",
+          67
+        ],
+        [
+          "Butter",
+          "Dijon mustard",
+          31
+        ],
+        [
+          "Butter",
+          "Parmesan",
+          67
+        ],
+        [
+          "Butter",
+          "Spinach",
+          32
+        ],
+        [
+          "Butter",
+          "Sun-dried tomatoes",
+          69
+        ],
+        [
+          "Butter",
+          "Lemon juice",
+          35
+        ],
+        [
+          "Shallot",
+          "Garlic",
+          101
+        ],
+        [
+          "Shallot",
+          "Orzo",
+          93
+        ],
+        [
+          "Shallot",
+          "White wine",
+          23
+        ],
+        [
+          "Shallot",
+          "Dijon mustard",
+          96
+        ],
+        [
+          "Shallot",
+          "Parmesan",
+          25
+        ],
+        [
+          "Shallot",
+          "Spinach",
+          95
+        ],
+        [
+          "Shallot",
+          "Sun-dried tomatoes",
+          99
+        ],
+        [
+          "Shallot",
+          "Lemon juice",
+          94
+        ],
+        [
+          "Garlic",
+          "Orzo",
+          95
+        ],
+        [
+          "Garlic",
+          "White wine",
+          28
+        ],
+        [
+          "Garlic",
+          "Dijon mustard",
+          100
+        ],
+        [
+          "Garlic",
+          "Parmesan",
+          27
+        ],
+        [
+          "Garlic",
+          "Spinach",
+          98
+        ],
+        [
+          "Garlic",
+          "Sun-dried tomatoes",
+          108
+        ],
+        [
+          "Garlic",
+          "Lemon juice",
+          101
+        ],
+        [
+          "Orzo",
+          "White wine",
+          22
+        ],
+        [
+          "Orzo",
+          "Dijon mustard",
+          95
+        ],
+        [
+          "Orzo",
+          "Parmesan",
+          19
+        ],
+        [
+          "Orzo",
+          "Spinach",
+          95
+        ],
+        [
+          "Orzo",
+          "Sun-dried tomatoes",
+          95
+        ],
+        [
+          "Orzo",
+          "Lemon juice",
+          95
+        ],
+        [
+          "White wine",
+          "Dijon mustard",
+          36
+        ],
+        [
+          "White wine",
+          "Parmesan",
+          92
+        ],
+        [
+          "White wine",
+          "Spinach",
+          32
+        ],
+        [
+          "White wine",
+          "Sun-dried tomatoes",
+          82
+        ],
+        [
+          "White wine",
+          "Lemon juice",
+          39
+        ],
+        [
+          "Dijon mustard",
+          "Parmesan",
+          30
+        ],
+        [
+          "Dijon mustard",
+          "Spinach",
+          100
+        ],
+        [
+          "Dijon mustard",
+          "Sun-dried tomatoes",
+          108
+        ],
+        [
+          "Dijon mustard",
+          "Lemon juice",
+          100
+        ],
+        [
+          "Parmesan",
+          "Spinach",
+          27
+        ],
+        [
+          "Parmesan",
+          "Sun-dried tomatoes",
+          72
+        ],
+        [
+          "Parmesan",
+          "Lemon juice",
+          33
+        ],
+        [
+          "Spinach",
+          "Sun-dried tomatoes",
+          114
+        ],
+        [
+          "Spinach",
+          "Lemon juice",
+          99
+        ],
+        [
+          "Sun-dried tomatoes",
+          "Lemon juice",
+          116
+        ]
+      ],
+      "per_serving": {
+        "kcal": 452.3,
+        "protein_g": 24.2,
+        "fat_g": 27.7,
+        "carb_g": 27.2,
+        "fiber_g": 2.3,
+        "sugars_g": 2.7,
+        "sodium_mg": 596.8,
+        "satfat_g": 13.6
+      },
+      "plant_diversity": 13,
+      "n_components": {
+        "fiber": 8.1,
+        "protein": 48.4,
+        "sodium": 74.1,
+        "satfat": 32.2,
+        "sugars": 94.6
+      },
+      "n_index": 51.5,
+      "both_high": false
+    }
+  },
+  "cream_swaps": {
+    "cream_mean_shared": 4.2,
+    "candidates": [
+      {
+        "candidate": "Whole milk",
+        "mean_shared": 38.0,
+        "kcal_238g": 145.0,
+        "satfat_238g": 4.4
+      },
+      {
+        "candidate": "Evaporated milk",
+        "mean_shared": 1.7,
+        "kcal_238g": 319.0,
+        "satfat_238g": 10.9
+      },
+      {
+        "candidate": "Yogurt (plain, whole milk)",
+        "mean_shared": 13.6,
+        "kcal_238g": 145.0,
+        "satfat_238g": 5.0
+      },
+      {
+        "candidate": "Skimmed milk",
+        "mean_shared": 0.1,
+        "kcal_238g": 81.0,
+        "satfat_238g": 0.1
+      }
+    ]
+  },
+  "rice_adds": {
+    "baseline_d_mean": 110.4,
+    "candidates": [
+      {
+        "candidate": "Garlic",
+        "grams": 10,
+        "mean_shared": 100.5,
+        "new_d_mean": 107.6,
+        "pairs": [
+          [
+            "White rice",
+            103
+          ],
+          [
+            "Quinoa",
+            94
+          ],
+          [
+            "Black beans",
+            100
+          ],
+          [
+            "Corn",
+            102
+          ],
+          [
+            "Cilantro",
+            105
+          ],
+          [
+            "Lime juice",
+            99
+          ]
+        ]
+      },
+      {
+        "candidate": "Ginger",
+        "grams": 10,
+        "mean_shared": 122.8,
+        "new_d_mean": 114.0,
+        "pairs": [
+          [
+            "White rice",
+            122
+          ],
+          [
+            "Quinoa",
+            94
+          ],
+          [
+            "Black beans",
+            119
+          ],
+          [
+            "Corn",
+            125
+          ],
+          [
+            "Cilantro",
+            140
+          ],
+          [
+            "Lime juice",
+            137
+          ]
+        ]
+      },
+      {
+        "candidate": "Cumin",
+        "grams": 2,
+        "mean_shared": 106.5,
+        "new_d_mean": 109.3,
+        "pairs": [
+          [
+            "White rice",
+            99
+          ],
+          [
+            "Quinoa",
+            93
+          ],
+          [
+            "Black beans",
+            98
+          ],
+          [
+            "Corn",
+            108
+          ],
+          [
+            "Cilantro",
+            121
+          ],
+          [
+            "Lime juice",
+            120
+          ]
+        ]
+      },
+      {
+        "candidate": "Onion",
+        "grams": 40,
+        "mean_shared": 101.7,
+        "new_d_mean": 107.9,
+        "pairs": [
+          [
+            "White rice",
+            113
+          ],
+          [
+            "Quinoa",
+            92
+          ],
+          [
+            "Black beans",
+            106
+          ],
+          [
+            "Corn",
+            105
+          ],
+          [
+            "Cilantro",
+            98
+          ],
+          [
+            "Lime juice",
+            96
+          ]
+        ]
+      }
+    ]
+  }
+}

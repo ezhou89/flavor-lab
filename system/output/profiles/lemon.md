@@ -1,0 +1,217 @@
+# Lemon — chemical profile
+FlavorDB entity 240 · Fruit Citrus · 193 molecules
+Source: FlavorDB entity_details?id=240 (CC BY-NC-SA 3.0, research use)
+
+## Top pairings by shared molecules
+- #1/934 Orange [Fruit] — 163 shared
+- #2/934 Mandarin Orange [Fruit Citrus] — 159 shared
+- #3/934 Lime [Fruit Citrus] — 144 shared
+- #4/934 Ginger [Spice] — 143 shared
+- #5/934 Pepper [Spice] — 142 shared
+- #6/934 Celery [Spice] — 140 shared
+- #7/934 Basil [Herb] — 139 shared
+- #8/934 Coriander [Herb] — 139 shared
+- #9/934 Tea [Plant] — 139 shared
+- #10/934 Laurel [Plant] — 137 shared
+- #11/934 Rosemary [Herb] — 137 shared
+- #12/934 Dill [Herb] — 136 shared
+- #13/934 Oregano [Spice] — 136 shared
+- #14/934 Marjoram [Spice] — 134 shared
+- #15/934 Spearmint [Herb] — 134 shared
+
+## Molecules (193)
+- (+)-alpha-Terpineol (PubChem CID 442501) — oil, mint, citrus, lilac, floral, woody, anise, terpene, pine
+- (+)-delta-Cadinene (PubChem CID 441005) — herbal, woody, thyme, wood, medicine, dry
+- (+)-Neomenthol (PubChem CID 439263) — camphoraceous, minty, sweet, mentholic
+- (+)-trans-Limonene oxide (PubChem CID 449290) — green
+- (-)-Linalool (PubChem CID 443158) — fresh, floral, woody, natural, lavender, deep
+- (Z)-Beta-Ocimene (PubChem CID 5320250) — citrus, warm, herb, floral, sweet, flower
+- (Z)-cinnamyl alcohol (PubChem CID 5280511) — oil, powdery, cinnamic, bitter, sweet, balsam, hyacinth, spicy, green
+- (Z)-Hex-3-en-1-ol (PubChem CID 5281167) — leafy, grass, foliage, vegetable, herbal, fresh, cut grass, oily, green
+- .alpha.-Cubebene (PubChem CID 86609) — wax, herbal, waxy, herb
+- 1-Hexen-3-Ol (PubChem CID 20928) — ethereal, rum, green
+- 1-Nonanol (PubChem CID 8914) — fatty, dusty, rose, fat, floral, green, clean, wet, orange, fresh, bitter, oily
+- 1-octanol (PubChem CID 957) — burnt, orange, rose, waxy, chemical, metal, aldehydic, mushroom, green
+- 1-Pyrroline (PubChem CID 79803) — shrimp, ammoniacal
+- 1195-32-0 (PubChem CID 62385) — styrene, citrus, gasoline, clove, guaiacol, pine, spicy, phenolic
+- 2,3-butanedione (PubChem CID 650) — butter, caramel, oily, creamy, sweet, pungent, strong
+- 2-(4-Hydroxyphenyl)ethanol (PubChem CID 10393) — floral, sweet, fruity, mild
+- 2-Butanone (PubChem CID 6569) — ethereal, ether, fruity, acetone, camphor
+- 2-Ethyl-4-hydroxy-5-methyl-3(2H)-furanone (PubChem CID 33931) — butterscotch, caramel, sweet, candy
+- 2-Isopropyl-5-methylcyclohexanone (PubChem CID 6986) — mint, fresh, peppermint, sweet, cool, minty, green
+- 2-Methyl-1-Butanol (PubChem CID 8723) — roasted, onion, malt, wine, fruity
+- 2-Methylbutyraldehyde (PubChem CID 7284) — musty, coffee, cocoa, nutty, almond
+- 2-Phenylethanol (PubChem CID 6054) — lilac, rose, rose water, honey, rose flower, floral, spice, bitter, rose dried
+- 3,4-Dihydroxybenzaldehyde (PubChem CID 8768) — almond, medical, bitter, dry
+- 3,4-Dihydroxybenzoic Acid (PubChem CID 72) — phenolic, balsamic, mild
+- 3,7-Dimethyl-1-octanol (PubChem CID 7792) — waxy, citrus, aldehydic, musty, green, soapy, bitter, leathery
+- 3-(Methylthio)propionaldehyde (PubChem CID 18635) — potato, vegetable, tomato, fishy, musty, earthy, creamy, peanut, cooked potato, beef
+- 3-Carene (PubChem CID 26049) — lemon, citrus, sweet, resin
+- 3-Hexanone (PubChem CID 11509) — ether, waxy, grape, sweet, rum, fruity
+- 3-Methyl-1-butanol (PubChem CID 31260) — oil, alcoholic, burnt, whiskey, malt, banana, fusel, fruity
+- 3-Methyl-2-butenal (PubChem CID 61020) — brown, sweet, pungent, fruity, cherry, nutty, almond
+- 3-Methylbutanal (PubChem CID 11552) — peach, sour, chocolate, ethereal, malt, fatty, aldehydic
+- 3-methylthiopropanol (PubChem CID 10448) — sulfurous, potato, onion, vegetable, sweet, soup
+- 3-Octanol (PubChem CID 11527) — citrus, nut, moss, herbal, earthy, woody, melon, minty, mushroom, spicy
+- 3-Pentanone (PubChem CID 7288) — ethereal, acetone, ether
+- 3-Phenylpropanoic acid (PubChem CID 107) — balsamic, rose, fatty, sweet, musk, cinnamon
+- 3-Thujene (PubChem CID 17868) — wood, woody, herb, green
+- 4-Hexen-3-One (PubChem CID 5365811) — ethereal, pungent, tropical, metallic, spicy, green
+- 4-hydroxybenzaldehyde (PubChem CID 126) — woody, sweet, balsam, nutty, almond
+- 4-Methyl-2-pentanone (PubChem CID 7909) — solvent, spice, herbal, sharp, fruity, dairy, green
+- 4674-50-4 (PubChem CID 20797) — grapefruit peel, citrus, gardenia, woody, grapefruit
+- 6-Methyl-5-Hepten-2-One (PubChem CID 9862) — pepper, apple, mushroom, citrus, musty, rubber, nutty, green, hazelnut, bitter, lemongrass
+- 6753-98-6 (PubChem CID 6508206) — wood, woody
+- AC1L9CNW (PubChem CID 442355) — wood, woody, spice
+- acetone (PubChem CID 180) — solvent, apple, pear, ethereal
+- Acrolein (PubChem CID 7847) — cherry, almond
+- Allyl Alcohol (PubChem CID 7858) — mustard, pungent
+- alpha-Farnesene (PubChem CID 5281516) — citrus, lime, neroli, herbal, myrrh, sweet, bergamot, wood, lavender, green
+- alpha-L-Sorbopyranose (PubChem CID 441484) — sweet, bitter
+- alpha-Maltose (PubChem CID 439341) — odorless, sweet
+- Alpha-Phellandrene (PubChem CID 7460) — mint, citrus, peppery, spice, herbal, turpentine, woody, terpene, green
+- Alpha-Pinene (PubChem CID 6654) — harsh, turpentine, minty, fresh, earthy, sweet, woody, terpene, pine, camphor
+- Alpha-Selinene (PubChem CID 10856614) — amber
+- Alpha-Sinensal (PubChem CID 5281534) — mandarin, citrus, orange
+- Alpha-Terpinene (PubChem CID 7462) — lemon, citrus, terpene, medicinal, herbal, woody, bitter, camphoraceous
+- alpha-TERPINEOL (PubChem CID 17100)
+- Alpha-Terpinyl Acetate (PubChem CID 111037) — citrus, lime, wax, herbal, sweet, bergamot, lavender, pine
+- apigenin (PubChem CID 5280443) — bitter
+- benzaldehyde (PubChem CID 240) — cherry, almond, sweet, burnt sugar, sharp, strong, bitter
+- benzyl alcohol (PubChem CID 244) — berry, balsamic, rose, floral, walnut, sweet, cherry, phenolic, flower, grapefruit
+- Benzyl Benzoate (PubChem CID 2345) — oil, pineapple, balsamic, herbal, strawberry, oily, faint, sweet, balsam, cherry, almond, herb, cheese
+- Beta-Caryophyllene (PubChem CID 5281515) — spice, clove, sweet, woody, wood, dry
+- beta-cis-farnesene (PubChem CID 5317319) — wood, citrus, sweet, woody
+- Beta-Elemene (PubChem CID 6918391) — wax, herbal, fresh, waxy, herb
+- Beta-Phellandrene (PubChem CID 11142) — mint, terpentine
+- Beta-Pinene (PubChem CID 14896) — resinous, resin, turpentine, green, hay, woody, pine, dry
+- betaine (PubChem CID 247) — bland
+- calcium lactate (PubChem CID 13144) — odorless
+- Camphene (PubChem CID 6616) — fir needle, woody, herbal, camphor
+- Carveol (PubChem CID 7438) — caraway, minty, spearmint, fresh
+- Carvone (PubChem CID 7439) — mint, licorice, fennel, basil, minty
+- CHEBI:49249 (PubChem CID 403919) — balsamic
+- CID 644104 (PubChem CID 644104) — grassy, very mild
+- cinnamaldehyde (PubChem CID 637511) — spice, warm, red hots, paint, clove, sweet, candy, cinnamon
+- Cinnamic Acid (PubChem CID 444539) — storax, sweet, honey, balsam
+- cinnamyl alcohol (PubChem CID 5315892) — hyacinth, spicy, powdery, sweet, cinnamic, balsam, green, bitter
+- cis-3-Hexenal (PubChem CID 643941) — apple, fatty, fruity, leaf, grassy, weedy, green
+- cis-3-Hexenyl acetate (PubChem CID 5363388) — apple, fresh, banana, sweet, fruity, grassy, green
+- cis-limonene 1,2 oxide (PubChem CID 6430738) — citrus, fresh
+- Citral (PubChem CID 638011) — lemon, citrus, bitter, sweet, sharp, mint
+- Citronellal (PubChem CID 7794) — lemon, citrus, rose, fat, herbal, waxy, floral, sweet, aldehydic, cherry, dry
+- Citronellol (PubChem CID 8842) — waxy, bitter, citrus, rose, leather, geranium, floral, rose bud
+- Citronellyl acetate (PubChem CID 9017) — lemon, citrus, rose, floral, fruit, woody, fruity, tropical, dust, green
+- coumarin (PubChem CID 323) — sweet, new mown hay, green, tonka, bitter
+- Cyclopentanone (PubChem CID 8452) — minty
+- D-Lactic acid (PubChem CID 61503) — acidic, odorless
+- D-Limonene (PubChem CID 440917) — mint, lemon, citrus, orange, fresh, sweet
+- D-mannitol (PubChem CID 6251) — odorless, sweet
+- daidzein (PubChem CID 5281708) — bitter
+- Daidzin (PubChem CID 107971) — bitter
+- Decanal (PubChem CID 8175) — citrus, soap, orange peel, tallow, waxy, floral, sweet, aldehydic
+- Decyl Acetate (PubChem CID 8167) — oil, citrus, orange, pineapple, rose, waxy, fresh, clean, laundered cloths, soapy
+- Dipentene (PubChem CID 22311) — lemon, citrus, orange, herbal, woody, terpene, citric, camphor
+- DL-Liquiritigenin (PubChem CID 1889) — bitter
+- Dodecanal (PubChem CID 8194) — citrus, fat, waxy, floral, lily, aldehydic, soapy, green
+- Ethyl Acetate (PubChem CID 8857) — pineapple, ethereal, sweet, anise, fruity, balsam, weedy, green
+- Ethyl Vinyl Ketone (PubChem CID 15394) — peppery, mustard, garlic, onion, fish, pungent
+- Eucalyptol (PubChem CID 2758) — mint, pepper, herbal, eucalyptus, sweet, camphor
+- Farnesal (PubChem CID 5280598) — floral, minty
+- farnesol (PubChem CID 445070) — orange, linden, mild, clove, fresh, waxy, floral, muguet, sweet, anise, lily, balsam, angelica, pear, grapefruit
+- Gamma-Terpinene (PubChem CID 7461) — lemon, gasoline, tropical, terpene, turpentine, herbal, woody, bitter, oily, lime
+- Geraniol (PubChem CID 637566) — citrus, rose, waxy, floral, sweet, fruity, geranium
+- Geranyl Acetate (PubChem CID 1549026) — waxy, rose, lavender, green, floral, bitter
+- Geranyl formate (PubChem CID 5282109) — neroli, tea, green, rose, fresh, bitter
+- Heptanal (PubChem CID 8130) — citrus, ozone, fat, herbal, fresh, wine-lee, rancid, fatty, aldehydic, green
+- Heptanoic Acid (PubChem CID 8094) — sour, cheesy, sweat, rancid, cheese
+- Hexanal (PubChem CID 6184) — leafy, grass, sweaty, tallow, fat, fresh, fatty, fruity, aldehydic, green
+- Hexanoic Acid (PubChem CID 8892) — fatty, sour, sweat, cheese
+- hydrogen cyanide (PubChem CID 768) — bitter
+- hydrogen peroxide (PubChem CID 784) — bitter
+- indole (PubChem CID 798) — burnt, jasmine, mothball, animal, fishy, floral, moth ball, naphthelene, honey, fecal
+- indole-3-acetic acid (PubChem CID 802) — sour, odorless, mild
+- Isobutyraldehyde (PubChem CID 6561) — malt, fresh, floral, pungent, aldehydic, green
+- Isoeugenol (PubChem CID 853433) — carnation, clove, floral, sweet, woody, flower, spicy, phenolic
+- isoliquiritigenin (PubChem CID 638278) — bitter
+- Isopulegol (PubChem CID 170833) — cooling, minty, woody, medicinal
+- Isorhamnetin (PubChem CID 5281654) — bitter
+- Isovaleric Acid (PubChem CID 10430) — sour, sweat, acid, stinky, sweaty, animal, rancid, tropical, feet, cheese
+- kaempferol (PubChem CID 5280863) — bitter
+- lanatoside C (PubChem CID 3879) — fatty, metallic
+- Limonen-10-yl acetate (PubChem CID 61781) — minty, sweet, fruity, mild
+- Linalool (PubChem CID 6549) — lemon, citrus, orange, floral, sweet, woody, blueberry, bois de rose, lavender, flower, green
+- Linalyl Acetate (PubChem CID 8294) — citrus, fruit, sweet, woody, bergamot, lavender, green
+- Linamarin (PubChem CID 11128) — bitter
+- luteolin (PubChem CID 5280445) — bitter
+- Menthone (PubChem CID 26447) — menthol, camphor, peppermint, deep, herbal, raspberry, bitter, camphoraceous
+- methanethiol (PubChem CID 878) — sulfur, garlic, gasoline, decomposing cabbage
+- Methyl Anthranilate (PubChem CID 8635) — neroli, flower, lemon, honey, strawberry, orange flower, grapefruit, medicinal, grape, bitter, fruity, lime
+- Methyl Benzoate (PubChem CID 7150) — prune, cananga, floral, wintergreen, lettuce, sweet, almond, herb, phenolic
+- Methyl dl-jasmonate (PubChem CID 6428089) — jasmine
+- Methyl jasmonate (PubChem CID 5367719) — magnolia, jasmine, fresh, waxy, floral, oily, melon, petal
+- MLS002607979 (PubChem CID 235284) — bitter
+- Myrcene (PubChem CID 31253) — peppery, spice, balsamic, must, balsam, terpene, spicy, plastic
+- Naringen (PubChem CID 85704) — bland
+- naringenin (PubChem CID 439246) — bitter
+- naringin (PubChem CID 442428) — bitter
+- Neral (PubChem CID 643779) — lemon, lemon peel, sweet, citral
+- nerol (PubChem CID 643820) — neroli, natural, citrus, sweet, magnolia, bitter
+- Nerolidol (PubChem CID 5284507) — citrus, wax, waxy, floral, woody, wood, flower, green
+- Neryl acetate (PubChem CID 1549025) — citrus, lime, dewy, rose, floral, fruit, pear, blossom, soapy, grapefruit
+- Neryl butyrate (PubChem CID 5352162) — apple, orange, rose, waxy, oily, fatty, fruit, sweet, fruity, tropical, leaf, raspberry, green
+- Neryl formate (PubChem CID 5354882) — rose, herbal, fruity, geranium, tea, green
+- Neryl propionate (PubChem CID 5365982) — berry, jammy, rose, fresh, waxy, floral, bitter, fruity, tropical, green
+- nicotine (PubChem CID 89594) — bitter
+- Nobiletin (PubChem CID 72344) — bitter
+- Nomilin (PubChem CID 326240) — bitter
+- Nonanal (PubChem CID 31289) — citrus, lime, orange peel, rose, fat, green, fishy, waxy, fresh, fatty, peely, aldehydic, orris, grapefruit
+- Nonyl Acetate (PubChem CID 8918) — waxy, gardenia, soapy, tropical, fruit, green, clean, sweet, bitter, fruity
+- Nootkatone (PubChem CID 1268142)
+- NSC5112 (PubChem CID 5284639) — bitter
+- Ocimene (PubChem CID 5281553) — citrus, herbal, sweet, woody, tropical, terpene, herb, green
+- Octanal (PubChem CID 454) — lemon, citrus, soap, orange peel, fat, waxy, fatty, aldehydic, green
+- octanoic acid (PubChem CID 379) — cheesy, sweat, vegetable, waxy, fatty, rancid, oily, cheese
+- Octyl acetate (PubChem CID 8164) — herbal, waxy, earthy, mushroom, green
+- p-coumaric acid (PubChem CID 637542) — balsam, balsamic
+- P-Cymene (PubChem CID 7463) — solvent, citrus, spice, gasoline, fresh, woody, terpene
+- p-Menth-1-en-9-ol (PubChem CID 86753) — fruit, herbal, fruity, herb
+- Pentadecanal (PubChem CID 17697) — waxy, fresh
+- Pentadecane (PubChem CID 12391) — alkane, waxy
+- Perillaldehyde (PubChem CID 16441) — mint, spice, fat, herbal, fresh, oily, fatty, sweet, cherry, grassy, cumin, green
+- Phenethyl acetate (PubChem CID 7654) — tobacco, rose, floral, sweet, honey, fruity, tropical
+- phenylacetaldehyde (PubChem CID 998) — hyacinth, honey, clover, sweet, hawthorne, cocoa, grapefruit, green, peanut, floral, bitter
+- Phenylacetic Acid (PubChem CID 999) — honeysuckle, sour, waxy, floral, sweet, honey, civet, flower
+- phloretin (PubChem CID 4788) — odorless, bitter
+- Phlorizin (PubChem CID 6072) — bitter
+- Propionaldehyde (PubChem CID 527) — solvent, alcohol, whiskey, wine, earthy, cocoa, pungent, nutty
+- quercetin (PubChem CID 5280343) — bitter
+- Sabinene (PubChem CID 18818) — citrus, spice, pepper, turpentine, woody, terpene, wood, pine
+- Sabinene hydrate (PubChem CID 62367) — minty, eucalyptus, terpene, green
+- salicylic acid (PubChem CID 338) — nutty, faint, phenolic
+- Sinapic Acid (PubChem CID 637775) — odorless
+- succinic acid (PubChem CID 1110) — sour, odorless
+- Tangeretin (PubChem CID 68077) — bitter
+- Taxifolin (PubChem CID 439533) — bitter
+- Terpinen-4-ol (PubChem CID 11230) — must, pepper, turpentine, musty, woody, sweet, nutmeg, earth
+- Terpinolene (PubChem CID 11463) — citrus, fresh, sweet, woody, pine, plastic
+- Terpinyl propionate (PubChem CID 62328) — citrus, geranium, tropical, old wood, green, herbal, bitter
+- Tetradecanal (PubChem CID 31291) — citrus peel, incense, amber, wax, waxy, fatty, musk, flower, dry
+- Tetradecane (PubChem CID 12389) — alkane, waxy, mild
+- Tetradecanoic acid (PubChem CID 11005) — fatty, soapy, waxy, coconut
+- thiamine (PubChem CID 1130) — bitter
+- Thiamine Hydrochloride (PubChem CID 6202) — mild, sour, bitter
+- Thymol (PubChem CID 6989) — herbal, thyme, camphor, medicinal, phenolic
+- trans-.alpha.-bergaptene (PubChem CID 6428986) — wood, tea, woody, warm
+- trans-2-Dodecenal (PubChem CID 5283361) — citrus, orange, fat, herbal, waxy, mandarin, sweet, fruity, aldehydic, metallic, green
+- trans-2-Hexen-1-Ol (PubChem CID 5318042) — leafy, alcohol, pepper, wine, green, fresh, fruit, unripe banana, fruity, leaf, walnut
+- trans-2-Nonenal (PubChem CID 5283335) — waxy, green, fatty, paper, melon, cucumber
+- trans-3-Hexen-1-ol (PubChem CID 5284503) — moss, bitter, fresh, fatty, earthy, intensely, green
+- Tributyrin (PubChem CID 6050) — waxy, bitter, fatty, cheese, creamy
+- Tridecanal (PubChem CID 25311) — grapefruit peel, citrus, must, fresh, waxy, sweet, clean, aldehydic, soapy, flower, petal
+- Undecanal (PubChem CID 8186) — oil, laundry, citrus, waxy, fresh, floral, fatty, sweet, pungent, aldehydic, soapy, green
+- Valencen (PubChem CID 288227) — oil, citrus, orange, asprin, grapefruit, fresh, oily, dry, sweet, woody, green
+- Valeric acid (PubChem CID 7991) — sweat, putrid, sweaty, acidic, animal, rancid, sickening
+- vanillin (PubChem CID 1183) — vanilla, chocolate, sweet, creamy
+
+Chart: lemon.svg (counts only; FlavorDB has no OAV data — none shown).

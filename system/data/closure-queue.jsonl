@@ -1,0 +1,91 @@
+{"date": "2026-12-07", "source": "recipe", "ingredient": "salt", "category": "thin", "entity": "Salt", "molecules": 4}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "potassium chloride", "category": "unmapped"}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "corn flour", "category": "unmapped"}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "artificial color", "category": "unmapped"}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "lactic acid", "category": "unmapped"}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "citric acid", "category": "unmapped"}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "disodium inosinate", "category": "unmapped"}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "disodium guanylate", "category": "unmapped"}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "maltodextrin", "category": "fuzzy", "candidates": ["Valerian"]}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "lactose", "category": "fuzzy", "candidates": ["Nachos"]}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "spices", "category": "fuzzy", "candidates": ["Allspice", "Rice"]}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "natural flavor", "category": "fuzzy", "candidates": ["Purple laver"]}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "whey", "category": "thin", "entity": "Whey", "molecules": 4}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "monosodium glutamate", "category": "thin", "entity": "Monosodium Glutamate", "molecules": 1}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "sugar", "category": "thin", "entity": "Sugar", "molecules": 5}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "skim milk", "category": "thin", "entity": "Skimmed Milk", "molecules": 5}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "natural flavoring", "category": "unmapped"}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "spice", "category": "fuzzy", "candidates": ["Allspice", "Rice"]}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "corn syrup", "category": "thin", "entity": "Corn Syrup", "molecules": 2}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "water", "category": "thin", "entity": "Water", "molecules": 4}
+{"date": "2026-12-07", "source": "recipe", "ingredient": "high fructose corn syrup", "category": "thin", "entity": "High-Fructose Corn Syrup", "molecules": 2}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "water dropwort (minari)", "category": "unmapped", "cell": "Korean x home cooking x fermentation", "dish": "kimchi-maangchi", "note": "optional in recipe; no FlavorDB entity"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "fish sauce", "category": "unmapped", "cell": "Korean x home cooking x fermentation", "dish": "kimchi-maangchi", "note": "no FlavorDB entity"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "fermented salted shrimp (saeujeot)", "category": "unmapped", "cell": "Korean x home cooking x fermentation", "dish": "kimchi-maangchi", "note": "near candidate Trassi 146 (Indonesian shrimp paste) \u2014 different product, NOT substituted"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "palm sugar", "category": "unmapped", "cell": "Thai x street food x frying", "dish": "pad-thai-hot-thai-kitchen", "note": "no FlavorDB entity; Sugar 781 is a different sugar, NOT substituted"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "eggs", "category": "unmapped", "cell": "Thai x street food x frying", "dish": "pad-thai-hot-thai-kitchen", "note": "no Egg entity in FlavorDB (Egg roll 842 is a dish, not an egg)"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "bean sprouts", "category": "unmapped", "cell": "Thai x street food x frying", "dish": "pad-thai-hot-thai-kitchen", "note": "no entity; Mung bean 457 is the unsprouted bean, NOT substituted"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Killer Hogs The Hot Rub", "category": "unmapped", "cell": "American x BBQ & grilling x smoking", "dish": "pulled-pork-reed", "note": "proprietary commercial rub; composition not published, NOT decomposed"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Killer Hogs BBQ sauce", "category": "unmapped", "cell": "American x BBQ & grilling x smoking", "dish": "pulled-pork-reed", "note": "proprietary commercial sauce; composition not published, NOT decomposed"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "American x home cooking", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "American x fine dining", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "American x street food", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "American x baking & dessert", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "American x meal prep", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "American x soups & stews", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "American x seafood", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "American x plant-based", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Japanese x home cooking", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Japanese x fine dining", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Japanese x street food", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Japanese x baking & dessert", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Japanese x BBQ & grilling", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Japanese x meal prep", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Japanese x soups & stews", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Japanese x seafood", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Japanese x plant-based", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Korean x fine dining", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Korean x street food", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Korean x baking & dessert", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Korean x BBQ & grilling", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Korean x meal prep", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Korean x soups & stews", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Korean x seafood", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Korean x plant-based", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Thai x home cooking", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Thai x fine dining", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Thai x baking & dessert", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Thai x BBQ & grilling", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Thai x meal prep", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Thai x soups & stews", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Thai x seafood", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Thai x plant-based", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Mexican x home cooking", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Mexican x fine dining", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Mexican x street food", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Mexican x baking & dessert", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Mexican x BBQ & grilling", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Mexican x meal prep", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Mexican x soups & stews", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Mexican x seafood", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "layer-cluster", "ingredient": "Mexican x plant-based", "category": "empty-cell", "note": "no evidence dish in this cell; zero tagged ingredients"}
+{"date": "2026-12-07", "source": "gold-set", "ingredient": "Mozzarella", "category": "unmapped", "note": "gold-set: unresolved in gold-seed \u2014 no FlavorDB entity; blocks Tomato-Mozzarella and Basil-Mozzarella gold entries"}
+{"date": "2026-12-07", "source": "gold-set", "ingredient": "Balsamic Vinegar", "category": "unmapped", "note": "gold-set: unresolved in gold-seed \u2014 no FlavorDB entity; blocks Strawberry-Balsamic gold entry"}
+{"date": "2026-12-07", "source": "gold-set", "ingredient": "Watermelon", "category": "unmapped", "note": "gold-set: unresolved in gold-seed \u2014 no FlavorDB entity; blocks Watermelon-Feta gold entry"}
+{"date": "2026-12-07", "source": "gold-set", "ingredient": "Feta Cheese", "category": "unmapped", "note": "gold-set: unresolved in gold-seed \u2014 no FlavorDB entity; blocks Watermelon-Feta gold entry"}
+{"date": "2026-12-07", "source": "One Skillet Creamy Sun-Dried Tomato Chicken and Orzo", "ingredient": "Olive oil", "category": "unmapped"}
+{"date": "2026-12-07", "source": "One Skillet Creamy Sun-Dried Tomato Chicken and Orzo", "ingredient": "Red pepper flakes", "category": "thin", "entity": "Red pepper flakes", "molecules": 3}
+{"date": "2026-12-07", "source": "One Skillet Creamy Sun-Dried Tomato Chicken and Orzo", "ingredient": "Kosher salt", "category": "thin", "entity": "Kosher salt", "molecules": 4}
+{"date": "2026-12-07", "source": "One Skillet Creamy Sun-Dried Tomato Chicken and Orzo", "ingredient": "Heavy cream", "category": "thin", "entity": "Heavy cream", "molecules": 5}
+{"date": "2026-12-07", "source": "One Skillet Creamy Sun-Dried Tomato Chicken and Orzo", "ingredient": "Olive oil", "category": "unmapped"}
+{"date": "2026-12-07", "source": "One Skillet Creamy Sun-Dried Tomato Chicken and Orzo", "ingredient": "Red pepper flakes", "category": "thin", "entity": "Red pepper flakes", "molecules": 3}
+{"date": "2026-12-07", "source": "One Skillet Creamy Sun-Dried Tomato Chicken and Orzo", "ingredient": "Kosher salt", "category": "thin", "entity": "Kosher salt", "molecules": 4}
+{"date": "2026-12-07", "source": "One Skillet Creamy Sun-Dried Tomato Chicken and Orzo", "ingredient": "Heavy cream", "category": "thin", "entity": "Heavy cream", "molecules": 5}
+{"date": "2026-12-07", "source": "One Skillet Creamy Sun-Dried Tomato Chicken and Orzo", "ingredient": "Olive oil", "category": "unmapped"}
+{"date": "2026-12-07", "source": "One Skillet Creamy Sun-Dried Tomato Chicken and Orzo", "ingredient": "Red pepper flakes", "category": "thin", "entity": "Red pepper flakes", "molecules": 3}
+{"date": "2026-12-07", "source": "One Skillet Creamy Sun-Dried Tomato Chicken and Orzo", "ingredient": "Kosher salt", "category": "thin", "entity": "Kosher salt", "molecules": 4}
+{"date": "2026-12-07", "source": "One Skillet Creamy Sun-Dried Tomato Chicken and Orzo", "ingredient": "Heavy cream", "category": "thin", "entity": "Heavy cream", "molecules": 5}
+{"date": "2026-12-07", "source": "One Skillet Creamy Sun-Dried Tomato Chicken and Orzo", "ingredient": "Olive oil", "category": "unmapped"}
+{"date": "2026-12-07", "source": "One Skillet Creamy Sun-Dried Tomato Chicken and Orzo", "ingredient": "Red pepper flakes", "category": "thin", "entity": "Red pepper flakes", "molecules": 3}
+{"date": "2026-12-07", "source": "One Skillet Creamy Sun-Dried Tomato Chicken and Orzo", "ingredient": "Kosher salt", "category": "thin", "entity": "Kosher salt", "molecules": 4}
+{"date": "2026-12-07", "source": "One Skillet Creamy Sun-Dried Tomato Chicken and Orzo", "ingredient": "Heavy cream", "category": "thin", "entity": "Heavy cream", "molecules": 5}

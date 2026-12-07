@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="890" height="1000" viewBox="0 0 890 1000" font-family="Helvetica, Arial, sans-serif">
+<rect width="890" height="1000" fill="#fdfcf8"/>
+<text x="40" y="60" font-size="34" font-weight="bold" fill="#1a1a1a">Doritos Nacho Cheese (US) — pairwise shared molecules</text>
+<text x="40" y="92" font-size="17" fill="#555">Cell = shared-molecule count between the two ingredients, computed from the local FlavorDB snapshot.</text>
+<text x="40" y="116" font-size="17" fill="#555">Counts only — FlavorDB has no odor-activity (OAV) data, so this is overlap, not perceived strength.</text>
+<text x="40" y="140" font-size="17" fill="#555">Diagonal (grey) = the ingredient's own molecule count. † = thin entity (&lt;10 molecules) — flagged, not headlined.</text>
+<text x="242" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 242 180)">Corn</text>
+<text x="306" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 306 180)">Cheddar Cheese</text>
+<text x="370" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 370 180)">Salt †</text>
+<text x="434" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 434 180)">Whey †</text>
+<text x="498" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 498 180)">Buttermilk</text>
+<text x="562" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 562 180)">Romano Cheese</text>
+<text x="626" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 626 180)">Tomato</text>
+<text x="690" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 690 180)">Onion</text>
+<text x="754" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 754 180)">Sugar †</text>
+<text x="818" y="180" font-size="15" fill="#222" text-anchor="start" transform="rotate(-35 818 180)">Garlic</text>
+<text x="200" y="228" font-size="16" fill="#222" text-anchor="end">Corn</text>
+<rect x="210" y="190" width="62" height="62" fill="#e3e0d8"/>
+<text x="241" y="229" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">200</text>
+<rect x="274" y="190" width="62" height="62" fill="#e3c598"/>
+<text x="305" y="229" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">49</text>
+<rect x="338" y="190" width="62" height="62" fill="#f1e7d3"/>
+<text x="369" y="229" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="402" y="190" width="62" height="62" fill="#f1e7d3"/>
+<text x="433" y="229" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="466" y="190" width="62" height="62" fill="#efe2cb"/>
+<text x="497" y="229" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">10</text>
+<rect x="530" y="190" width="62" height="62" fill="#e7cfa9"/>
+<text x="561" y="229" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">36</text>
+<rect x="594" y="190" width="62" height="62" fill="#c98a2d"/>
+<text x="625" y="229" font-size="19" font-weight="bold" fill="#fff" text-anchor="middle">130</text>
+<rect x="658" y="190" width="62" height="62" fill="#d19c4e"/>
+<text x="689" y="229" font-size="19" font-weight="bold" fill="#fff" text-anchor="middle">105</text>
+<rect x="722" y="190" width="62" height="62" fill="#f1e6d2"/>
+<text x="753" y="229" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<rect x="786" y="190" width="62" height="62" fill="#d29e52"/>
+<text x="817" y="229" font-size="19" font-weight="bold" fill="#fff" text-anchor="middle">102</text>
+<text x="200" y="292" font-size="16" fill="#222" text-anchor="end">Cheddar Cheese</text>
+<rect x="210" y="254" width="62" height="62" fill="#e3c598"/>
+<text x="241" y="293" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">49</text>
+<rect x="274" y="254" width="62" height="62" fill="#e3e0d8"/>
+<text x="305" y="293" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">148</text>
+<rect x="338" y="254" width="62" height="62" fill="#f2e9d7"/>
+<text x="369" y="293" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="402" y="254" width="62" height="62" fill="#f2e9d7"/>
+<text x="433" y="293" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="466" y="254" width="62" height="62" fill="#eee0c7"/>
+<text x="497" y="293" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">13</text>
+<rect x="530" y="254" width="62" height="62" fill="#cd943f"/>
+<text x="561" y="293" font-size="19" font-weight="bold" fill="#fff" text-anchor="middle">116</text>
+<rect x="594" y="254" width="62" height="62" fill="#ddb880"/>
+<text x="625" y="293" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">67</text>
+<rect x="658" y="254" width="62" height="62" fill="#e6cda5"/>
+<text x="689" y="293" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">39</text>
+<rect x="722" y="254" width="62" height="62" fill="#f2e9d7"/>
+<text x="753" y="293" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="786" y="254" width="62" height="62" fill="#e9d4b2"/>
+<text x="817" y="293" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">29</text>
+<text x="200" y="356" font-size="16" fill="#222" text-anchor="end">Salt †</text>
+<rect x="210" y="318" width="62" height="62" fill="#f1e7d3"/>
+<text x="241" y="357" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="274" y="318" width="62" height="62" fill="#f2e9d7"/>
+<text x="305" y="357" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="338" y="318" width="62" height="62" fill="#e3e0d8"/>
+<text x="369" y="357" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">4</text>
+<rect x="402" y="318" width="62" height="62" fill="#f1e7d3"/>
+<text x="433" y="357" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="466" y="318" width="62" height="62" fill="#f1e7d3"/>
+<text x="497" y="357" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="530" y="318" width="62" height="62" fill="#f2e9d7"/>
+<text x="561" y="357" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="594" y="318" width="62" height="62" fill="#f1e7d3"/>
+<text x="625" y="357" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="658" y="318" width="62" height="62" fill="#f2e9d7"/>
+<text x="689" y="357" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="722" y="318" width="62" height="62" fill="#f1e7d3"/>
+<text x="753" y="357" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="786" y="318" width="62" height="62" fill="#f1e7d3"/>
+<text x="817" y="357" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<text x="200" y="420" font-size="16" fill="#222" text-anchor="end">Whey †</text>
+<rect x="210" y="382" width="62" height="62" fill="#f1e7d3"/>
+<text x="241" y="421" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="274" y="382" width="62" height="62" fill="#f2e9d7"/>
+<text x="305" y="421" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="338" y="382" width="62" height="62" fill="#f1e7d3"/>
+<text x="369" y="421" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="402" y="382" width="62" height="62" fill="#e3e0d8"/>
+<text x="433" y="421" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">4</text>
+<rect x="466" y="382" width="62" height="62" fill="#f1e7d3"/>
+<text x="497" y="421" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="530" y="382" width="62" height="62" fill="#f2e9d7"/>
+<text x="561" y="421" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="594" y="382" width="62" height="62" fill="#f1e7d3"/>
+<text x="625" y="421" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="658" y="382" width="62" height="62" fill="#f2e9d7"/>
+<text x="689" y="421" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="722" y="382" width="62" height="62" fill="#f1e7d3"/>
+<text x="753" y="421" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="786" y="382" width="62" height="62" fill="#f1e7d3"/>
+<text x="817" y="421" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<text x="200" y="484" font-size="16" fill="#222" text-anchor="end">Buttermilk</text>
+<rect x="210" y="446" width="62" height="62" fill="#efe2cb"/>
+<text x="241" y="485" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">10</text>
+<rect x="274" y="446" width="62" height="62" fill="#eee0c7"/>
+<text x="305" y="485" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">13</text>
+<rect x="338" y="446" width="62" height="62" fill="#f1e7d3"/>
+<text x="369" y="485" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="402" y="446" width="62" height="62" fill="#f1e7d3"/>
+<text x="433" y="485" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="466" y="446" width="62" height="62" fill="#e3e0d8"/>
+<text x="497" y="485" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">16</text>
+<rect x="530" y="446" width="62" height="62" fill="#f1e6d2"/>
+<text x="561" y="485" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<rect x="594" y="446" width="62" height="62" fill="#efe2cb"/>
+<text x="625" y="485" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">10</text>
+<rect x="658" y="446" width="62" height="62" fill="#f1e6d2"/>
+<text x="689" y="485" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<rect x="722" y="446" width="62" height="62" fill="#f1e7d3"/>
+<text x="753" y="485" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="786" y="446" width="62" height="62" fill="#f1e6d2"/>
+<text x="817" y="485" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<text x="200" y="548" font-size="16" fill="#222" text-anchor="end">Romano Cheese</text>
+<rect x="210" y="510" width="62" height="62" fill="#e7cfa9"/>
+<text x="241" y="549" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">36</text>
+<rect x="274" y="510" width="62" height="62" fill="#cd943f"/>
+<text x="305" y="549" font-size="19" font-weight="bold" fill="#fff" text-anchor="middle">116</text>
+<rect x="338" y="510" width="62" height="62" fill="#f2e9d7"/>
+<text x="369" y="549" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="402" y="510" width="62" height="62" fill="#f2e9d7"/>
+<text x="433" y="549" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="466" y="510" width="62" height="62" fill="#f1e6d2"/>
+<text x="497" y="549" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<rect x="530" y="510" width="62" height="62" fill="#e3e0d8"/>
+<text x="561" y="549" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">121</text>
+<rect x="594" y="510" width="62" height="62" fill="#e0c08e"/>
+<text x="625" y="549" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">56</text>
+<rect x="658" y="510" width="62" height="62" fill="#e9d3b1"/>
+<text x="689" y="549" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">30</text>
+<rect x="722" y="510" width="62" height="62" fill="#f2e9d7"/>
+<text x="753" y="549" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="786" y="510" width="62" height="62" fill="#ead6b6"/>
+<text x="817" y="549" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">26</text>
+<text x="200" y="612" font-size="16" fill="#222" text-anchor="end">Tomato</text>
+<rect x="210" y="574" width="62" height="62" fill="#c98a2d"/>
+<text x="241" y="613" font-size="19" font-weight="bold" fill="#fff" text-anchor="middle">130</text>
+<rect x="274" y="574" width="62" height="62" fill="#ddb880"/>
+<text x="305" y="613" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">67</text>
+<rect x="338" y="574" width="62" height="62" fill="#f1e7d3"/>
+<text x="369" y="613" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="402" y="574" width="62" height="62" fill="#f1e7d3"/>
+<text x="433" y="613" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="466" y="574" width="62" height="62" fill="#efe2cb"/>
+<text x="497" y="613" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">10</text>
+<rect x="530" y="574" width="62" height="62" fill="#e0c08e"/>
+<text x="561" y="613" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">56</text>
+<rect x="594" y="574" width="62" height="62" fill="#e3e0d8"/>
+<text x="625" y="613" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">271</text>
+<rect x="658" y="574" width="62" height="62" fill="#cc923c"/>
+<text x="689" y="613" font-size="19" font-weight="bold" fill="#fff" text-anchor="middle">118</text>
+<rect x="722" y="574" width="62" height="62" fill="#f1e6d2"/>
+<text x="753" y="613" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<rect x="786" y="574" width="62" height="62" fill="#d09a4a"/>
+<text x="817" y="613" font-size="19" font-weight="bold" fill="#fff" text-anchor="middle">108</text>
+<text x="200" y="676" font-size="16" fill="#222" text-anchor="end">Onion</text>
+<rect x="210" y="638" width="62" height="62" fill="#d19c4e"/>
+<text x="241" y="677" font-size="19" font-weight="bold" fill="#fff" text-anchor="middle">105</text>
+<rect x="274" y="638" width="62" height="62" fill="#e6cda5"/>
+<text x="305" y="677" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">39</text>
+<rect x="338" y="638" width="62" height="62" fill="#f2e9d7"/>
+<text x="369" y="677" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="402" y="638" width="62" height="62" fill="#f2e9d7"/>
+<text x="433" y="677" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="466" y="638" width="62" height="62" fill="#f1e6d2"/>
+<text x="497" y="677" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<rect x="530" y="638" width="62" height="62" fill="#e9d3b1"/>
+<text x="561" y="677" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">30</text>
+<rect x="594" y="638" width="62" height="62" fill="#cc923c"/>
+<text x="625" y="677" font-size="19" font-weight="bold" fill="#fff" text-anchor="middle">118</text>
+<rect x="658" y="638" width="62" height="62" fill="#e3e0d8"/>
+<text x="689" y="677" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">180</text>
+<rect x="722" y="638" width="62" height="62" fill="#f2e8d6"/>
+<text x="753" y="677" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">2</text>
+<rect x="786" y="638" width="62" height="62" fill="#cc913a"/>
+<text x="817" y="677" font-size="19" font-weight="bold" fill="#fff" text-anchor="middle">120</text>
+<text x="200" y="740" font-size="16" fill="#222" text-anchor="end">Sugar †</text>
+<rect x="210" y="702" width="62" height="62" fill="#f1e6d2"/>
+<text x="241" y="741" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<rect x="274" y="702" width="62" height="62" fill="#f2e9d7"/>
+<text x="305" y="741" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="338" y="702" width="62" height="62" fill="#f1e7d3"/>
+<text x="369" y="741" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="402" y="702" width="62" height="62" fill="#f1e7d3"/>
+<text x="433" y="741" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="466" y="702" width="62" height="62" fill="#f1e7d3"/>
+<text x="497" y="741" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="530" y="702" width="62" height="62" fill="#f2e9d7"/>
+<text x="561" y="741" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="594" y="702" width="62" height="62" fill="#f1e6d2"/>
+<text x="625" y="741" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<rect x="658" y="702" width="62" height="62" fill="#f2e8d6"/>
+<text x="689" y="741" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">2</text>
+<rect x="722" y="702" width="62" height="62" fill="#e3e0d8"/>
+<text x="753" y="741" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">5</text>
+<rect x="786" y="702" width="62" height="62" fill="#f1e6d2"/>
+<text x="817" y="741" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<text x="200" y="804" font-size="16" fill="#222" text-anchor="end">Garlic</text>
+<rect x="210" y="766" width="62" height="62" fill="#d29e52"/>
+<text x="241" y="805" font-size="19" font-weight="bold" fill="#fff" text-anchor="middle">102</text>
+<rect x="274" y="766" width="62" height="62" fill="#e9d4b2"/>
+<text x="305" y="805" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">29</text>
+<rect x="338" y="766" width="62" height="62" fill="#f1e7d3"/>
+<text x="369" y="805" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="402" y="766" width="62" height="62" fill="#f1e7d3"/>
+<text x="433" y="805" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="466" y="766" width="62" height="62" fill="#f1e6d2"/>
+<text x="497" y="805" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<rect x="530" y="766" width="62" height="62" fill="#ead6b6"/>
+<text x="561" y="805" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">26</text>
+<rect x="594" y="766" width="62" height="62" fill="#d09a4a"/>
+<text x="625" y="805" font-size="19" font-weight="bold" fill="#fff" text-anchor="middle">108</text>
+<rect x="658" y="766" width="62" height="62" fill="#cc913a"/>
+<text x="689" y="805" font-size="19" font-weight="bold" fill="#fff" text-anchor="middle">120</text>
+<rect x="722" y="766" width="62" height="62" fill="#f1e6d2"/>
+<text x="753" y="805" font-size="19" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<rect x="786" y="766" width="62" height="62" fill="#e3e0d8"/>
+<text x="817" y="805" font-size="19" font-weight="bold" fill="#444" text-anchor="middle">143</text>
+<text x="40" y="875" font-size="15" fill="#777">Unmapped/fuzzy label items (gaps, not guessed): vegetable oil, maltodextrin, MSG, spices, skim milk, bell peppers, colors, flavors, acids.</text>
+<text x="40" y="901" font-size="15" fill="#777">Source: FlavorDB (CC BY-NC-SA 3.0, research use) · local snapshot 2026-12-04 · deterministic set intersections</text>
+</svg>
