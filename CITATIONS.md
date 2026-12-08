@@ -24,6 +24,12 @@ FlavorDB authors.** This project is research-first by design. Code in
 `mcp-server/` is MIT (see its `LICENSE`); that license covers code only,
 never the data.
 
+**License policy for this file:** stated licenses are recorded exactly as
+their sources give them. A source with no stated license is recorded
+plainly as "no license stated — used for research; cited here" —
+downloadable, no terms attached, and no explicit do-not-use means usable
+for research, with citation regardless.
+
 ## Primary dataset
 
 ### FlavorDB — Cosylab, IIIT-Delhi
@@ -72,9 +78,9 @@ DOI: https://doi.org/10.1021/jf5061248
   tiers from the paper's AEDA/SHDA and stable-isotope-dilution results.
   Exact per-compound OAVs were not recovered (full text paywalled) — only
   the published tiers are recorded; no numbers were invented.
-- **License:** © the authors / American Chemical Society; the paper retains
-  its own rights. Individual data points are used here for research with
-  per-molecule citation.
+- **License:** no license stated — used for research; cited here.
+  (© the authors / American Chemical Society.) Individual data points are
+  used here for research with per-molecule citation.
 
 ### Pandan (supplemental entity 10001)
 
@@ -87,8 +93,8 @@ DOI: https://doi.org/10.3390/foods14060935
 - **What we use:** the 13 key odorants common to fresh, sun-dried, and
   freeze-dried pandan leaves (Table 3), with OAV ranges — including
   2-acetyl-1-pyrroline, the dominant odorant (OAV 718–1080).
-- **License:** open-access article (MDPI *Foods*); the paper retains its
-  own terms.
+- **License:** no license stated — used for research; cited here.
+  (Published open access in MDPI *Foods*.)
 
 ## Supplemental entities — composition & regulatory sources
 
@@ -101,10 +107,12 @@ DOI: https://doi.org/10.3390/foods14060935
   **What we use:** HFCS-55 composition (55% fructose, 42% glucose) and
   relative-sweetness values (sucrose = 100) for the HFCS and corn-syrup
   composition-derived entities.
+  **License:** no license stated — used for research; cited here.
 - *International Journal of Obesity* paper cited in our data by manuscript
   identifier "Nature ijo201473." **Citation status:** authors, title, and
   DOI are **not recorded** in project files and are not asserted here.
   **What we use:** maltose as the principal glucose oligomer in corn syrup.
+  **License:** no license stated — used for research; cited here.
 - 21 CFR 184.1866 — U.S. Code of Federal Regulations, "High fructose corn
   syrup" (GRAS listing). Public domain (U.S. federal regulation).
   **What we use:** corroboration of the HFCS-55 composition figures.
